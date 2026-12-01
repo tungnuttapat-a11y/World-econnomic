@@ -375,6 +375,12 @@
     $("#banners").innerHTML = banners.map(b => `<div class="banner">${esc(b)}</div>`).join("");
     $("#mode").innerHTML = modeHTML();
     $("#tabs").innerHTML = TABS.map(t => `<button class="tab" role="tab" id="tab-${t.id}" aria-selected="${t.id === tab.id}" data-tab="${t.id}">${esc(t.name)}</button>`).join("");
+    if (tab.id === "crisis") {
+      $("#panel").innerHTML = `<div id="crisis-root"></div>`;
+      $("#panel").setAttribute("aria-labelledby", "tab-" + tab.id);
+      if (window.renderCrisis) window.renderCrisis($("#crisis-root"));
+      return;
+    }
     $("#panel").innerHTML = tab.id === "big"
       ? `${EXTRA.big()}<div class="grid">${tab.keys.map(tileHTML).join("")}</div>`
       : `${tab.id === "thai" ? manualFlow() : ""}<div class="grid">${tab.keys.map(tileHTML).join("")}</div>${EXTRA[tab.id]()}`;

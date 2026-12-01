@@ -141,6 +141,7 @@ window.TABS = [
   { id: "thai", name: "ไทย", keys: ["SET", "USDTHB", "DXY", "SPX"] },
   { id: "gold", name: "ทอง", keys: ["GOLD", "REAL10Y", "DXY", "US10Y"] },
   { id: "rates", name: "ดอกเบี้ย-ดอลลาร์", keys: ["US2Y", "US10Y", "US30Y", "REAL10Y", "CURVE", "BEI10", "DXY", "USDTHB"] },
+  { id: "crisis", name: "วิกฤต & พอร์ต", keys: [] },
   { id: "big", name: "ภาพใหญ่", keys: ["MOVE", "VIX3M", "HY", "STRESS", "NFCI", "MMF", "COPPER", "BEI10"] },
 ];
 

@@ -77,7 +77,7 @@ window.MODE_RULES = [
     sentence: "ตลาดตื่นตระหนก: เทขายแทบทุกอย่าง รวมถึงทองและพันธบัตร เพื่อถือเงินสด",
     conditions: [
       { must: true, w: 3, label: `มาตรวัดความกลัวสูงมาก (≥ ${T.fearHigh})`, check: c => (c.fear == null ? null : c.fear >= T.fearHigh) },
-      { w: 2, label: `ลงพร้อมกันอย่างน้อย ${T.breadth} ใน 6 (หุ้นสหรัฐ ทอง พันธบัตร Bitcoin น้ำมัน หุ้นไทย)`, check: c => {
+      { must: true, w: 2, label: `ลงพร้อมกันอย่างน้อย ${T.breadth} ใน 6 (หุ้นสหรัฐ ทอง พันธบัตร Bitcoin น้ำมัน หุ้นไทย)`, check: c => {
           const xs = [dn(c.sg("SPX")), dn(c.sg("GOLD")), up(c.sg("US10Y")), dn(c.sg("BTC")), dn(c.sg("WTI")), dn(c.sg("SET"))];
           if (xs.filter(x => x != null).length < 4) return null;
           return xs.filter(x => x === true).length >= T.breadth; } },

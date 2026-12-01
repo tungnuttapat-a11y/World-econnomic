@@ -44,6 +44,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           node tests/rules.test.js
+          node tests/portfolio.test.js
 
       - name: ดึงข้อมูลตลาด
         timeout-minutes: 18
