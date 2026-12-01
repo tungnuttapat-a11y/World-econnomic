@@ -52,6 +52,13 @@ class TestCrises(unittest.TestCase):
         ys = [("2020-01-01", 2.0), ("2020-01-02", 1.0)]
         self.assertGreater(B.bond_index(ys)[-1][1], 107)    # ดอกเบี้ยลง 1% -> ราคาขึ้นราว 9%
 
+    def test_splice_extends_history(self):
+        main = [("2000-01-03", 300.0), ("2000-01-04", 301.0)]
+        older = [("1999-12-30", 150.0), ("1999-12-31", 145.0), ("2000-01-03", 150.0)]
+        r = B.splice(main, older)
+        self.assertEqual(r[0], ("1999-12-30", 300.0))      # ปรับระดับให้ต่อกันพอดี
+        self.assertEqual(r[2], ("2000-01-03", 300.0))
+
     def test_cash_index_accrues(self):
         r = B.cash_index([("2020-01-01", 5.0), ("2021-01-01", 5.0)])
         self.assertAlmostEqual(r[-1][1], 105.0, places=1)

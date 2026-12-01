@@ -25,8 +25,8 @@ BEFORE_DAYS = 10
 ASSETS = {
     "SPX":   ("หุ้นสหรัฐ (S&P 500)", "หุ้นสหรัฐ", "USD", [("yahoo", "^GSPC")], "ดัชนีราคา ไม่รวมเงินปันผล"),
     "IXIC":  ("หุ้นเทคฯ (Nasdaq)", "หุ้นเทคฯ", "USD", [("yahoo", "^IXIC")], "ดัชนีราคา ไม่รวมเงินปันผล"),
-    "THAI":  ("หุ้นไทย", "หุ้นไทย", "THB", [("yahoo", "^SET.BK"), ("fred", "SPASTT01THM661N"), ("yahoo_usd", "THD")],
-              "SET จาก Yahoo หรือดัชนีราคาหุ้นไทยรายเดือนของ OECD (ผ่าน FRED) ถ้าไม่มีใช้กองทุน ETF หุ้นไทย THD (เป็นดอลลาร์ เริ่มปี 2008)"),
+    "THAI":  ("หุ้นไทย", "หุ้นไทย", "THB", [("yahoo", "^SET.BK"), ("fred_usd", "NASDAQNQTH"), ("yahoo_usd", "THD")],
+              "SET จาก Yahoo ถ้าไม่มีใช้ดัชนี NASDAQ Thailand (FRED) หรือกองทุน ETF หุ้นไทย THD ซึ่งคิดเป็นดอลลาร์"),
     "BOND10": ("พันธบัตรรัฐบาลสหรัฐ 10 ปี", "พันธบัตรสหรัฐ", "USD", [("bond", "DGS10")],
                "ประมาณผลตอบแทนรวม (ดอกเบี้ย + ราคา) จากอัตราผลตอบแทน 10 ปีของ FRED ไม่ใช่ราคากองทุนจริง"),
     "CASH":  ("เงินสดดอลลาร์ (ตั๋วเงินคลัง 3 เดือน)", "เงินสด", "USD", [("cash", "DTB3")], "ดอกเบี้ยตั๋วเงินคลัง 3 เดือนสะสม (FRED)"),
@@ -116,7 +116,37 @@ def cash_index(rates):
     return out
 
 
+# ต่อประวัติให้ยาวขึ้น: ถ้าแหล่งหลักเริ่มช้า ลองเอาข้อมูลก่อนหน้าจากแหล่งนี้มาต่อ (ปรับระดับให้ต่อเนื่อง ณ วันที่ต่อ)
+EXTEND = {"GOLD": ("stooq", "xauusd")}
+
+
+def splice(main, older):
+    if not older or not main:
+        return main
+    d0, v0 = main[0]
+    prev = [(d, v) for d, v in older if d < d0]
+    at = [v for d, v in older if d <= d0]
+    if not prev or not at:
+        return main
+    k = v0 / at[-1]
+    return [(d, v * k) for d, v in prev] + main
+
+
 def load_asset(key):
+    rows, ccy, src, errors = _load_asset(key)
+    if rows and key in EXTEND:
+        kind, sym = EXTEND[key]
+        try:
+            older = retry(lambda: stooq(sym)) if kind == "stooq" else None
+            ext = splice(rows, older)
+            if len(ext) > len(rows):
+                rows, src = ext, f"{src} + Stooq {sym} (ก่อน {rows[0][0][:4]})"
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"ต่อประวัติ {kind} {sym}: {e}")
+    return rows, ccy, src, errors
+
+
+def _load_asset(key):
     name, short, ccy, sources, note = ASSETS[key]
     errors = []
     for kind, sym in sources:
@@ -127,6 +157,8 @@ def load_asset(key):
                 return retry(lambda: yahoo(sym)), "USD", f"Yahoo {sym} (ดอลลาร์)", errors
             if kind == "fred":
                 return retry(lambda: fred(sym)), ccy, f"FRED {sym}", errors
+            if kind == "fred_usd":
+                return retry(lambda: fred(sym)), "USD", f"FRED {sym} (ดอลลาร์)", errors
             if kind == "stooq":
                 return retry(lambda: stooq(sym)), ccy, f"Stooq {sym}", errors
             if kind == "bond":
