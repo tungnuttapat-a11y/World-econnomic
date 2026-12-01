@@ -463,6 +463,8 @@
   /* ---------- เริ่มทำงาน ---------- */
   async function start() {
     try { state.tab = localStorage.getItem("tab") || "overview"; } catch (e) {}
+    const fromHash = location.hash.slice(1);                         // ลิงก์ตรงเข้าแท็บ เช่น #crisis
+    if (TABS.some(t => t.id === fromHash)) state.tab = fromHash;
     try {
       const [latest, history, manual, news, newsCfg, setFlow, regime] = await Promise.all([
         loadJSON("data/latest.json"), loadJSON("data/history.json").catch(() => ({})), loadJSON("config/manual.json").catch(() => null),
@@ -477,7 +479,11 @@
     render();
     document.addEventListener("click", ev => {
       const t = ev.target.closest("[data-tab]");
-      if (t) { state.tab = t.dataset.tab; try { localStorage.setItem("tab", state.tab); } catch (e) {} render(); return; }
+      if (t) {
+        state.tab = t.dataset.tab; try { localStorage.setItem("tab", state.tab); } catch (e) {}
+        try { history.replaceState(null, "", "#" + state.tab); } catch (e) {}
+        render(); t.scrollIntoView({ block: "nearest", inline: "center" }); return;
+      }
       const k = ev.target.closest(".tile[data-key]");
       if (k) { openDetail(k.dataset.key); return; }
       if (ev.target.closest("#btn-gloss")) openGlossary();
@@ -492,6 +498,11 @@
     for (const f of F.items) { let t = null; try { t = f.today(state.latest.series, state.manual); } catch (e) {} if (t === "up") up++; if (t === "down") down++; }
     return { title: F.title, upWord: F.upWord, downWord: F.downWord, up, down };
   } };
+
+  window.addEventListener("hashchange", () => {
+    const h = location.hash.slice(1);
+    if (state.latest && TABS.some(t => t.id === h) && h !== state.tab) { state.tab = h; render(); }
+  });
 
   if ("serviceWorker" in navigator && !window.__EMBED__) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
