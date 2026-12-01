@@ -4,12 +4,12 @@
  "institution": null,
  "proprietary": null,
  "retail": null,
- "confirmed": false,
+ "confirmed": true,
  "sources": [
   {
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 192.07 ลบ.(SET) : อินโฟเควสท์",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FTHBJVUt0eU00MWMzWkNNTnBtbkVTMW14WkZ4OHVSMk05VUtCNXd2QVh1dkg1a1kwVEZhVGpiSGNCdV9RZXBfUmdrZkhSN1BN?oc=5",
-   "source": "สำนักข่าวอินโฟเควสท์"
+   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 192.07 ลบ.(SET)",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41T2xNQ2plRko1NEhuUzhUWWhKbFVSZzhwMlMwbGFrbHRIdF9DOUM5dE1jM3JFdVdBUlB4SEpwZ281YVprRlFWakpB?oc=5",
+   "source": "RYT9"
   },
   {
    "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 192.76 ลบ.(SET+MAI) : อินโฟเควสท์",
@@ -18,6 +18,6 @@
   }
  ],
  "status": "ok",
- "fetched_at": "2026-12-01T18:19:18+07:00",
+ "fetched_at": "2026-12-02T02:38:14+07:00",
  "method": "พาดหัวข่าว"
 }
