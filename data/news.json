@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T07:07:03.684021+00:00",
+ "generated_at": "2026-12-12T11:59:58.123794+00:00",
  "topics": {
   "us_yields": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
      "title": "Gold rebounds as dollar and U.S. Treasury yields decline",
@@ -41,8 +41,24 @@
   },
   "fed": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "นอนมา! ตลาดคาดเฟดขึ้นดอกเบี้ย +0.25% ลุ้น CPI ต่อวันพฤหัส ชาวคริปโทฯ เข้าโหมดกลัวรุนแรง",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTm9oeUNRX2FFOVZNcVhoUWFvRlNTWkgyVFZ4bHN0QjJub0xfQjZFQjh2djRGSWxVclA0WW9LQXNrRkJKYzhUZ0VDaDB4N0ZUcHRsQ1ZEQlVBbk9TRVBwX2RETjQtajBKdWpvNG1lVXpoLWJ0aUdTb3d5NV8zbGI0U19RZVpBejV4Q2tKVU1UaHBLSWJ2T21EYjF5S1VyUUt6Y2E5Sg?oc=5",
+     "source": "efinanceThai",
+     "source_url": "https://www.efinancethai.com",
+     "published": "2026-12-12T09:33:00+00:00",
+     "lang": "th"
+    },
+    {
+     "title": "ชี้ชะตาดอกเบี้ยไทย หลังเฟดปรับขึ้นทิ้งห่าง กระทบเงินฝาก-เงินกู้คนไทยแค่ไหน?",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55WVM0S3RKY3BSaDdBNWpzOFVCMkNURGRfSHN5MDVJQkdOcXZNRWU1WUwwQzl3el9zR1BRdHM5aWpTS0UxVzZjU1llc2RFd053N1FF?oc=5",
+     "source": "เดลินิวส์",
+     "source_url": "https://www.dailynews.co.th",
+     "published": "2026-12-12T07:53:00+00:00",
+     "lang": "th"
+    },
     {
      "title": "How The Fed's Rate Hike Could Affect Wallets In California",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdk1YbXhSQ2Y2YmJDZk8tWXRncDJwZ2pmWmQwWkNoMVpoclhtemQzZFpzb1UyeVNmazJRaUxwa2x5QV9lNnRNck0tNk95VG9rYkJoNmIybGQtZG1nWnQ1OTJ2R3ZhTmkyX1A1M3dMRzZsNlJwOWctMDdWUmx4LTFUNEZIUE5sdy0yYkVKQ2tfM1FZYWRj0gGvAUFVX3lxTFBOT0RlNElmQk11MVlicmk5eDZPbHR6ZkxET0ZlU215WHdudUk2UW5xQzNkbWZqbnFEVU1QbEV4Y0FCNE1ab0RfOGZxQXpQRHlDd1ZQRkI3eFFxRm93bTV4VTlGTEJ0SjM3SWxEZlNQcTI2MkhQSFFSNklvNnNTSHZSaExMSTN5Snlwcnp2b1JTUkNUVkp4WFl3VFhSUkxIamxyclJfMlFZVkFCbHpPLWs?oc=5",
@@ -58,29 +74,21 @@
      "source_url": "https://www.vietnam.vn",
      "published": "2026-12-12T03:30:08+00:00",
      "lang": "th"
-    },
-    {
-     "title": "ราคาน้ำมันร่วงลง ราคาทองคำพุ่งสูงขึ้น แล้วทำไมเฟดจึงยังลังเลที่จะลดอัตราดอกเบี้ย?",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWZlM0xiM3hUb1FSQVZQWVhMRkE3WEJsS0pXM2ZwUTFXWVNSU2MzN20wdkowbjhYLW1lbWVsbWxUUGJjZjVfdzBEa2tqdXI4c3JzbDI2bDRrXzNSZjg4R184VEdDUG1MaERMOV9SdW8xOVdSSXcwY3FFY1lCSnZqWnFVQTUxRXJXekE?oc=5",
-     "source": "Vietnam.vn",
-     "source_url": "https://www.vietnam.vn",
-     "published": "2026-12-12T03:17:16+00:00",
-     "lang": "th"
-    },
-    {
-     "title": "\"ทองนิวยอร์ก\" ปิดลบ 2.10 ดอลลาร์ กังวลเฟดเดินหน้าขึ้นดอกเบี้ยปี 70",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1N0pfZUlzZWRzQkl0NEM0cVFOdzhFVXFJSzdzaVduZUtONDBVbFJQb2dlUGNNY2loUThuSi1pcXFiamNVWGROWExIYw?oc=5",
-     "source": "ข่าวหุ้นธุรกิจออนไลน์",
-     "source_url": "https://www.kaohoon.com",
-     "published": "2026-12-12T02:02:20+00:00",
-     "lang": "th"
     }
    ]
   },
   "vix": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "KS ชี้กรอบ SET สัปดาห์หน้า 1,400-1,480 จุด จับตาประชุม ECB-BOE-BOJ ทิศทางฟันด์โฟลว์ | ข่าวหุ้นธุรกิจ",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44bXBmdG9maWF3TmxxWXdocFAtUUNkRG9tQy12Y0tZQ3NnZ2J2a19OUkRhUlFReEZZNTgzX09uaWFvdVB3NUloM210TXp0Yi1jcGp3ZDNn?oc=5",
+     "source": "LINE TODAY",
+     "source_url": "https://today.line.me",
+     "published": "2026-12-12T06:13:37+00:00",
+     "lang": "th"
+    },
     {
      "title": "นักลงทุนกลับมาซื้อหุ้นเทคโนโลยีอีกครั้ง Nasdaq พุ่ง 1%",
      "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPbnQ4WU03OFdhTk5fYU9xOXZTc0UyYTI4c1BXTU9wb1I4NjhUUUtnUmx0b2RjQ1VJUWp5dnNZMUFkQlJhOEExeXh0dUwxbVIxU2N2TTY3SEEwUjlyVWpXQnlXZEhBdWJ3c1YyZlVuQkZwYWlsNlNpS3lTMlJsYWQyalpIRnBaMVh1em5OOUxHdDc5b1E4YWZUY25tVXItSTJHc2E3d2w3YzdTQmlrMWxqbmRaNFd3NDNOaGFDY2c3cE5BOVFkWExZZjJqOFBLYWQzUzl6UF9ZUlI0M05RRllwWVVoaS1KTG5zcjlaYUlqZ29aejhPVmtucGI5ZEZuc2RfX2lDZ0pLeDVvb0dnSzNqbUNydGxpZDZvZFR6cWVhN1RSYUhWZFFLZWFfR25YNlpPMTl3NUpJcUhJRHNGbUlxQV9QVWJLbk1zWDI3UWNzOXZBaVJNZWJoZ1dIcFJmbi1mS2F5SWRMWDdycGxSejJLbHVYeEtvSEI5eUpGbjVOVUc1UXJoaUFuWFEza3BVOFFXMnFNS1l5NXlzZWdHbmdmdEI1UFFILU9ES0tReHRJUlplX0dSbkUyT0M1SUh5SjV4THgycHp4WXhGZE1iTVJUTTduRWZpa1RUTXB1ZEMwTTVsMkRGbUVUNW9sbVVObEFtR0JxLVRySDdITVp3SkNSQThtOVRsR2ljU0xfQ2s5QWozZW9hWC1KM09QbE8wYkRPYnc2QUlIRXNNM2VWczBTQUk0S0VfNGw2aTlvRnU0VzYzbDZTQUhEeFNiejdZZldXLUNxOEUzYVFvNDJOX3lfSEJ3MWdXRkdM?oc=5",
@@ -98,41 +106,33 @@
      "lang": "th"
     },
     {
-     "title": "ราคาน้ำมันดิบเบรนท์และตลาดหุ้นนิวยอร์กปรับตัวลดลง",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyWURocnNHbFVqS0I1VjlNdW91czZISDM0MEhyRmd5RmRfaVBneVdmOWFjZzRtLVNKTktfVmdsOWE0QXpzU2lOaWFzVWRDdEtXWkxXNEVuVHM0VWloaHhVRElrZnZ3UlZCUUFNU0tR?oc=5",
-     "source": "Head Topics",
-     "source_url": "https://th.headtopics.com",
-     "published": "2026-12-12T00:41:00+00:00",
+     "title": "ดาวโจนส์ปิดตลาดลบ 154 จุด ผวาเฟดขึ้นดอกเบี้ยปี 70 ฉุดหุ้นพลังงานร่วงสวนทาง Nasdaq พุ่ง",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLT28xWXByRXB6cVd2Y1BmQ2RIYnUxZE01aXU1cDg5U3VaQjNyT0lXdFVkUGNlaVJUenh2V19JQk9ycGExV29pTGM4eWFaamhKTWJuZEJB?oc=5",
+     "source": "Thansettakij",
+     "source_url": "https://www.thansettakij.com",
+     "published": "2026-12-12T01:42:00+00:00",
      "lang": "th"
-    },
-    {
-     "title": "Why did the Cboe Volatility Index fall today? The VIX dropped about 11% Friday after Thursday's spike",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmFnS2Y2em5wTUszaWlvTUxIc0I0elRHVWNEbThoTWhxM3dOaTAtUU9Wd1Y2MUlfN3VLVUJCRzFBQk1rRDdMb3J3YUZRR2R1c180WC1iMlN0UDdVM2U0b05oMGJ6SXRrTWQxUk5JUnNMaXh4d0R1ODJKQzFiVUI0dTk5VGlBSzgzWDBZaHNkUE1CdXpfaXlJaGJUSjhGMlRPdXN1ems2RmQyMDhTek55eVZ0T3o4bnow?oc=5",
-     "source": "Nacionale",
-     "source_url": "https://www.nacionale.com",
-     "published": "2026-12-11T23:28:47+00:00",
-     "lang": "en"
     }
    ]
   },
   "dollar": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "KBANK มองกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 บ. จับตา 3 ธนาคารกลางใหญ่ประชุม | ข่าวหุ้นธุรกิจ",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aX1FsN1h1WkJoX1ZSc0paYVkzRzFPUERQNXdnSlJfTkFfS0o5WjBBMW1kN2d3ajR3UDdkbmlYZFF0TjBTYWVXT2pTLTRpbER5dVhXbUNR?oc=5",
-     "source": "LINE TODAY",
-     "source_url": "https://today.line.me",
-     "published": "2026-12-12T04:13:13+00:00",
-     "lang": "th"
+     "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ3kyTDloUUNVM0FWRGtmcjZtZE55WHZUcW8tb1J6REJkcGZMVWpoMV9rSjBMcF9mOG02bWlGLWFmX3lPVUxldzZHMUN1b2d5TkVtaVpJbjBqT3pjR0hUTGs0S29fa2drTjdwNVJsWE92XzJfRHpIX0J0dGU3bzBsX1RmM1FzXzBiOEl1T2F4RXI3R3FsVE03LVkyME5CUnppMjlwZ2ZncUtDdw?oc=5",
+     "source": "FOREX.com",
+     "source_url": "https://www.forex.com",
+     "published": "2026-12-12T10:37:08+00:00",
+     "lang": "en"
     },
     {
-     "title": "U.S. dollar ticks down",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVkwcXVvdUhFZHJNQkIyT0NfVHkyeG8tcUVsSmtqWjViUEp0UUozeWFDWElUc2tRUXBzdVlkMXFIYldnVTFXV2NUbDZObGxmbmRUVHc5NGlpcW9VY2ZtRlFVOWJWaGIxVXJJX2xmbVR1S0xncUxhVnYteDJnUkdaN09oQQ?oc=5",
-     "source": "巴士的報",
-     "source_url": "https://www.bastillepost.com",
-     "published": "2026-12-12T02:59:00+00:00",
+     "title": "Dollar Index Extends Rally to 105.493 as Fed Path Firms and AI Skepticism Deepens",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWU9xSjNZRXBWRGphbUQxaXpGMlp6S2xrVHpOUUNhQUZOQ2JNbGUwSzh2T3QtVmFYZ3Q1VEhDeGlfa0N2SVhoMm01ODN2ekZmb3l0bUludElsZTdXYkUySFlWWGNWUWJjTld4N0JDODByanhNV24xV2lqZXE1YkVTQzhiS1c3VEFhcC1fSXZvaGFYZVYwVFE0Ym91d3gzckpGMDRsVVJPMzZBLVk?oc=5",
+     "source": "PrimeXBT",
+     "source_url": "https://primexbt.com",
+     "published": "2026-12-12T09:01:49+00:00",
      "lang": "en"
     },
     {
@@ -144,95 +144,103 @@
      "lang": "th"
     },
     {
-     "title": "What December Seasonality Says About Gold and the Dollar",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaF9hRDRxQ2xtTlVxNzU4eGRuWjI2Y1kxZW51dVItU0hnLTNZZUJxVU5UVy02RGU2MFJXZ21pVkd5V29laG5ZM2FNX2lrR0tfS2toQ0cxMUNsZU1BbnZzY0JBZngwczFuVTlqVDlwQ056SVFMMURzdTBSZkEzb2xEN05RYWxsM1BHRmhnQ1VyRWpLTEtxbGtfalVpLTl4N2RtcDhEeXhwSENpRUU?oc=5",
-     "source": "FXEmpire",
-     "source_url": "https://www.fxempire.com",
-     "published": "2026-12-12T02:17:00+00:00",
-     "lang": "en"
+     "title": "“ทองนิวยอร์ก” ปิดลบ 2.10 ดอลลาร์ กังวลเฟดเดินหน้าขึ้นดอกเบี้ยปี 70 | ข่าวหุ้นธุรกิจ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLUhqQ3d3eU5Od3JRTzB4Y1V6SHRndXFMZDVjT08wdUFaWC1hTXI1TG0wRlBpRjBIak1VZjQza0VhNGZMeWRoVklkMGdLdzhfSmswZmRJVXhtSk8zQnR3X0FEN0d2WWJlOXU3NnQ5ZzFOZHlKU05lXzZCU0hIUk14OQ?oc=5",
+     "source": "LINE TODAY",
+     "source_url": "https://today.line.me",
+     "published": "2026-12-12T02:15:36+00:00",
+     "lang": "th"
     }
    ]
   },
   "oil": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
-     "source": "Haaretz",
-     "source_url": "https://www.haaretz.com",
-     "published": "2026-12-12T06:55:00+00:00",
+     "title": "Why Netanyahu's Exit Sent Oil Prices Tumbling, And How It Could Help Indian Markets On Monday",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVlmLUhkb1ZxeGZ2eTRYVm1zaTJrRVRoeWxNMWo0WlJXd1JQNWdyQmgyNEozN3puV1dSNXZvWGxaMWl4YjBjVWY1bU5PQzByMjBhR1pwM1BoaGF3Rzlya1pLNjYxUnVVOHJYNlBwODdnZlBmRzNGRk5pOU8wQkhaSElYNzZuUHQ4dm9NOGRocWhhTHZlM2RiYWN2RWlhWG5LTkJmSEJTbF9DNS14b2JWTmFiZmYzRHdRM21CTzFuTVU1UXd2X1UxbDRuckxBMDM10gHYAUFVX3lxTE91blJ6ZDJDTXRFSWE2azRndFhweGhHZXhwd1UwYTBWa2JVZDlIMVo2TGRkOEZ0UUkxaTJFbl9MT3dud283TjNvZHRfMmgwZHRLZ0FISXZUOU16Ml9GWjNYekl3N19YNF9XQzZXX05sVUdQeFZlamNoVzZGX2l2UXRHNEJpQjBrOFhCd3FPR2JGbmFpV3p5NFlhR09yQ21sOHIwNF9zeXQzd3AyTG1ZVWRESjk1WVNWZHE0YlVMbWtkcVYwNFNFR0ZWRTl4djZQMWZwZUdrWFEwTA?oc=5",
+     "source": "NDTV Profit",
+     "source_url": "https://www.ndtvprofit.com",
+     "published": "2026-12-12T10:04:49+00:00",
      "lang": "en"
     },
     {
-     "title": "Oil Prices Down - 11-12-26",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tR1c3MHFraW1Td2JiMmdFSmROOEJqWlMxQXg0aWhyTVlPM3dkSGhPaGFoYnZjWTZZeFdTeHhqMG9FdUllNVRhNnIxMUdja19xN2fSAVdBVV95cUxQYno2cl9BMnkwc2pab0dsa29PWTYzd09OOEtkcUhSZGtneVpCaEFxNW5RUjJyUTRKYlU4SzRDNFJSRlRkSXBiR0lrbjVWeUVkOXFnT1ZsMk0?oc=5",
-     "source": "Armenpress",
-     "source_url": "https://armenpress.am",
-     "published": "2026-12-12T06:55:00+00:00",
+     "title": "Iran War Could Usher in a New Energy World Order",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
+     "source": "The New York Times",
+     "source_url": "https://www.nytimes.com",
+     "published": "2026-12-12T10:01:04+00:00",
      "lang": "en"
     },
     {
-     "title": "ราคายางพาราสัปดาห์หน้า จ่อขาขึ้น กยท.เปิดกรอบยางแผ่นรมควันชั้น 3 แตะ 90.20 บาทต่อกิโลกรัม",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZ2FvSUVtTEtyYTUxTGNxSTl0TV91VUZEek1ORWV2UkM1ODdhUWlqa2lsSUZOaElOTjN3enRqejlHOXpBLXVvb2J6VWxPWlBmTHljMlRqWDBLa1JZbVhvNUpzUjU3eW9IUklnYjNB?oc=5",
-     "source": "Thansettakij",
-     "source_url": "https://www.thansettakij.com",
-     "published": "2026-12-12T05:00:00+00:00",
+     "title": "ราคาน้ำมันพรุ่งนี้ (13 ธ.ค. 69) อัปเดตราคาน้ำมันล่าสุด ปั๊มใหญ่",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Yb2VQWVdsQVVlc1ZhcjdFT3kxUnFmVVZUZy01WHRSeFhPVjRLR2pjVjJlQlRQQVVkbXJieVVLLUxaVjBVU0xXRmFRT2g4VzJXU2ZDZTdLTXdDdW1VZ3Jj?oc=5",
+     "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+     "source_url": "https://www.nationtv.tv",
+     "published": "2026-12-12T09:11:00+00:00",
      "lang": "th"
     },
     {
-     "title": "ดาวโจนส์ปิดลบ 154 จุด แรงขายหุ้น AI ชะลอ น้ำมันลด",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6MGZVaTREUzdzalBCUzlDQzk1RVNQaVRRa1JRWWpqTmhSVG9wSFk0d2MyNjBIVVYwMDFxMmJQRWpZZVI2aFQxc2c4bUYzQQ?oc=5",
-     "source": "Hoonsmart",
-     "source_url": "https://hoonsmart.com",
-     "published": "2026-12-12T03:23:26+00:00",
+     "title": "ราคาน้ำมันวันนี้: เบรนต์ที่ 84.77 ดอลลาร์ หลังร่วง 7.5% รายสัปดาห์",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oS2lMTm9pV1FUQ1FYd1ZzS3hFdzhybjgyNVppX1FCS1BVQk9yb3ZqMGZ1ZXdKa0x6cF9lV09tNTN5RnQ4bVlKS3p1bmRid0ttUVB2TTZ4RjAySHpnMDBmTGRuQnhqOTBYVm1TZVNLNDJWM0kxREVn?oc=5",
+     "source": "FinanceFeeds",
+     "source_url": "https://financefeeds.com",
+     "published": "2026-12-12T08:00:42+00:00",
      "lang": "th"
     }
    ]
   },
   "earnings": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Playing Defence: Why Earnings and AI Matter More Than Valuations",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTE0YnQ3SlpFaE5NRmU2dEZ5YlNqMkNkdjI1b2Q1bWJDS3RLWDd4VWdMcG1paGlVVHlycHJYU1pUdHpvVElwUEYxdDdsS3NlN1I3alVkNGFSeE1IcWpaMFIyWmdBSEN2WXRmQU1SSEVkOUQxNUwwZ1Rsa1ZzbHdyTzB3?oc=5",
-     "source": "The Dark Side Of The Boom",
-     "source_url": "https://thedarksideoftheboom.substack.com",
-     "published": "2026-12-12T04:30:38+00:00",
+     "title": "‘หุ้น Dell ดิ่ง 7%’ ลูกค้า AI สะดุดปัญหาเงินทุน พักโครงการดาต้าเซ็นเตอร์ ผู้ขายเซิร์ฟเวอร์เสี่ยงรับเคราะห์\n.\nหุ้น Dell บริษัทเทคโนโลยีสัญชาติอเมริกันที่จำหน่ายคอมพิวเตอร์ เซิร์ฟเวอร์ ระบบจัดเก็บข้อมูล และโครงสร้างพื้นฐานด้านไอที ร่วงลง 7% เมื่อวันศุกร์ (11 ธ.ค.) ท่ามกลางความกังวลต่อความเสี่ยงทางการเงินที่เกี่ยวข้องกับ “Nscale” ผู้ให้บริการคลาวด์ AI ที่ได้รับการสนับสนุนจาก Nvidia หลังบริษัทประสบปัญหาการจัดหาเงินทุน จนต้องระงับการก่อสร้างโครงการดาต้าเซ็นเตอร์ขนาดใหญ่ในรัฐเวสต์เวอร์จิเนียเป็นการชั่วคราว\n.\nสำนักข่าวรอยเตอร์สรายงานว่า ผู้ให้บริการคลาวด์ AI รุ่นใหม่ (Neocloud) กำลังเผชิญแรงกดดันด้านเงินทุนมากขึ้น จากการแข่งขันจัดหาที่ดิน พลังงาน และอุปกรณ์เพื่อเร่งขยายดาต้าเซ็นเตอร์ แม้ความต้องการพลังประมวลผล AI ยังคงเติบโตอย่างก้าวกระโดด\n.\nความเสี่ยงของ Dell ไม่ได้จำกัดอยู่เพียงรายได้จากการขายเซิร์ฟเวอร์และอุปกรณ์เครือข่ายให้แก่ Nscale เท่านั้น แต่ยังรวมถึงสัญญาเช่าอุปกรณ์ผ่าน Dell Financial Services ซึ่งเป็นหน่วยธุรกิจด้านการเงินของบริษัท โดยมีมูลค่าการชำระค่าเช่าในช่วงอายุสัญญาเริ่มต้นรวม",
+     "url": "https://news.google.com/rss/articles/CBMikwdBVV95cUxQbmhjVkhtZVdpc1NhbTFUY1BISE5EaV84aHQ1TEJaejNleDZ3Sy1FUXZSRW9OU3U2V01pTXRLSzBoSUEyeFdmc2FoX2tibmc2QU5heU5uTWdPeHBNd3dybnpSX05BNTlOUlRLa0VhbnBMNTZIRnVHNDJCOEZBTmZkQmdXRkFTd29CMHJ5VXBpREJaQzV3YmJRMUdnbDlERlZTaFJEc0ZlQU1vV0RCRDllN3ZiWGNkMkJRa2dQWV9jZVdqVVR0NklzTFAwdVh5U0M1NElqakd1dFlmOEo3d3ViekZ2NXlkUkRTYVAtVFBselF5a2tCZFI5UjZ6OWQ5c1Ezak01Ykp6VE9sWG5adVFLRDNDd1d3VElVd0MxYjBnZTlHbDBRVWFldEJBZlFZamVZUjFNSWFNRFhObDBIVk5xSGdMWkhOR1R6WkJLQU5QVWVkanJ1NUJ0dmNXenlNR2s2TXJVMnpJUmR1MC1CY2ZBNmxuUmZQclF2d2FuM1VBamEwYmljTWZjOWE4TWZDc250d0VIU2JfQU10dXFhWTdXRVZldXlyQzNiSlJNZndOZzI3ckxsemVoUjVpTjJLdmFST09hQ1lJa3V3STlzejF2bHJWMjZVUVA4Rzh4MktwWTdFSnFWd052QjJOZG53ZjlJcUhfQ3VYSTVuTGFiRWFwRV9XV1ozd2RBMU9DTmIzTzhsb05HS3o1QU1OdlVoOS1iZllRX2RzQVNOLVY2Z0haSGpYdTFkQXpydGExbkctc2l2eDNxenMxdFJwdzc1cWQ5Nl9RYVZ0TzlMckNKd2diX1ZjU3gtWU5hY2RHZ1ZUekxWTWdyTnd2S2gwMVp1dThOTnRIR3BPV3NSTGtnc3lXX0dHcW80UVpWcUFTLUhmWGdfTTZLdXZRN25HUFFlV3hkSGRVLTVvckVwczhWUXNqdE5rT3V2Qks0eUZsV0kyeVAzN1FVR0tmRG9sQ1BEMm5SSHFSa2pYV3dFNVh3RjB2czdXWEdGQU1LUjJ0VVVGd3ZybHRCTkZncEc1ME1TcXlEXzJIR0ZfVkFkUS1yWGwyX0w5SS1uMTR2MGtWYTlfYkk4TjZOLVVta2E2LU1hNzg5dHJQeUg3dlZTNGswbkd2ZTY0TzhrU204M1RMNk80Tlo3ZGp6RFZyOVU3VmUySmE3Vlc3RURhYl96am4xLWo5Y1V5OU5IdzZQNmJFaGxaR0QxUlk?oc=5",
+     "source": "Facebook",
+     "source_url": "https://www.facebook.com",
+     "published": "2026-12-12T11:30:05+00:00",
+     "lang": "th"
+    },
+    {
+     "title": "ทรัมป์ดึง “เจนเซน หวง” คืนเก้าอี้ซีอีโอ Nvidia ถูกสอบเข้ม จับตา SEC ตรวจสอบปมแทรกแซง",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySkJlTFk4TndoR3JReGhiN2o0b0xSdVBSSU4zbnBzSWphajlwRjJ2NUEtZTYyQ1pLMGd5UnA0bmNEczFieGJBd1VuZFhBNkZnRnBOd1Zn?oc=5",
+     "source": "LINE TODAY",
+     "source_url": "https://today.line.me",
+     "published": "2026-12-12T08:46:52+00:00",
+     "lang": "th"
+    },
+    {
+     "title": "Fiserv, Inc. (FISV) Stock Price, News, Quote & History",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KUGsyVXJXMmdZaFFySW1CQ01JcWl6X2tMRmE5Um1Kb3U0ejNIM09rRURUanlLZ09XeXVaQnUtVmJoemNkLXJaVU8zeTMtRU8wd2c?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "source_url": "https://ca.finance.yahoo.com",
+     "published": "2026-12-12T08:34:59+00:00",
      "lang": "en"
     },
     {
-     "title": "ดีลล่ม! SpaceX และ Tesla ยุติเจรจาควบรวมกิจการหลังตกลงราคาไม่ได้",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVo3RzgwUHIxUWFKUjlELVp4eHJyUW5aeV9nTC1xcUlBZVc2NlhTdHJ5aE95UWZqeUpTWmlmXzlEaExJd1pidzlaOGpEODB3RXpRcGhLMTB3YWI4SFZvTjRjN2tKSU9vZ1hfRHRzQ1dkeUEtYnpMb2lmX1hZWkFIVFJxeXdtRmpaTDg4dUdB?oc=5",
-     "source": "TechTalkThai",
-     "source_url": "https://www.techtalkthai.com",
-     "published": "2026-12-12T04:02:43+00:00",
-     "lang": "th"
-    },
-    {
-     "title": "Lululemon ประกาศเลิกขายรองเท้าปี 70 หลังยอดขายทรุดหนัก รายได้อเมริการ่วง 16% หุ้นดิ่ง 6%",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5weGtOVkptaGUtZi15aFlvQWpmWE1ZdThIMjY2NGJlR0luSXNhYmw3dVk3Z0VEZ09LWEMzcUw2azJYMzhJaUtRQUxocEh4NmhfclNBbU9R?oc=5",
+     "title": "PSL เซ็นกู้ EXIM BANK วงเงิน 655 ล้านบาท จำนองเรือ 2 ลำ หนุนดำเนินธุรกิจ",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zdXFuUW1hVjNlLWNPUkVaVW1yQndxWTNGU3h6cnI0S3NNbWc3WjZOQk9KakE0cGw0WjY1dnBBUDI3cEhmYXlIc0JHdTZIMXdzTWhEUVh5WGV3TkpXX2tMelBKY2NRWGZxLTdqclY2S3A?oc=5",
      "source": "LINE TODAY",
      "source_url": "https://today.line.me",
-     "published": "2026-12-12T00:36:29+00:00",
-     "lang": "th"
-    },
-    {
-     "title": "PayPal BNPL เข้า Apple Pay เพิ่ม Pay in 4 สูงสุด $2,000",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZk0wcDZWOXN6RERfMjU5Q2NBVGVEUnNoYVIxNHlLcExxNTVVS3VqbVp6NXFsaG9QbUVXcHFqOEVyNzBUeWFwVUIxUUdRbW5qUUM3SnlpQURuZ0wtOUpsU1c3NjZpcXNRcXRzeG9kYXA?oc=5",
-     "source": "FinanceFeeds",
-     "source_url": "https://financefeeds.com",
-     "published": "2026-12-11T22:20:27+00:00",
+     "published": "2026-12-12T08:07:09+00:00",
      "lang": "th"
     }
    ]
   },
   "us_economy": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "Inflation and retail sales in focus this week as the holiday shopping season heats up",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeWtfMXV3Tmg4M1paNVlKa00wVGtkVGxqTXZaT3hxRjRRWE1BUkMtWnVld0FVTEU5dXprNG0yZVp5U3ZfalNqbEY2ZmxMbmxHclI1dHpudWtsMVpZajdON3VKS29iYkhnMjRBTElublVWcXBTYUdhSkhKWXRLb0d2TTRyamVtbmtjRm1yWEhXOVFlTzFVTmVFVk5Mc1VVVnhtXzFQOGlNNVJScTItR3libVdPcEFRUlpFWmVSNVk3Q3JhUVNxWG9nRzAzZUV0YVZNUW9XNXlXMXo3T1ZsMzBVa1R3d25mQTFXSUVRdFpWVGRVeGY2bUxCcURKTzJHZktjNFJBbFFkd3NtZldaZ282Vg?oc=5",
+     "source": "Idaho State Journal",
+     "source_url": "https://www.idahostatejournal.com",
+     "published": "2026-12-12T09:00:08+00:00",
+     "lang": "en"
+    },
     {
      "title": "เปิดโจทย์ใหญ่ ‘Fed’ ปี 70 ดอกเบี้ยจะขึ้นอีกแค่ไหน? เมื่อเงินเฟ้อยังสูง",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRWI0blZUMVJ3Nk5DaE5yVEJSSmxfVm1LZ3ZUMURtd19GekJpLUJ1QmRMYk9BVmNlLTJJalJ6SGREZU1ja2ZoT0RnNXJoc3ZxZ0JUcEE1TzRMY1l0Vk1ybGFn?oc=5",
@@ -240,14 +248,6 @@
      "source_url": "https://www.bangkokbiznews.com",
      "published": "2026-12-12T01:41:00+00:00",
      "lang": "th"
-    },
-    {
-     "title": "UHERO Forecasts Hawai'i Real GDP and Payroll Jobs Will Both Decline in 2026",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3haSmdlQkgtaHYwN1ZLYUh0STJyT2JUaUl5dHk5UldEejZVUkEtRjVCWnZYbDVsN09McmdkS0dZa0RtVHlUcDZmeEpRZW4wWk9NTGkxZmJJZ2JOX1FCWGhhYUNfNl95b1I5bWVWTURoVzh4TS0xTnJJYXpyY3NDMVVrbGZkNXlQWWhXQkFRZ004NnM?oc=5",
-     "source": "Wisevoter",
-     "source_url": "https://wisevoter.com",
-     "published": "2026-12-12T01:26:00+00:00",
-     "lang": "en"
     },
     {
      "title": "Nissan is betting on SUVs to fuel its US comeback. Here's why",
@@ -269,60 +269,60 @@
   },
   "ai": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONlNpUk5WeXA3MzBfbjZTSm45dFpvYmViOEtHS0daMGh0aWU1X2Y3b3hBRGR0QmVLNGVxWmxyZVJQd19TR0ZzYVYyZURPUy1zbVZIMWFleXF0cW9IUkVfcEVMTmJYWVJFWW1NMnQ5Vk9YcjFNYkNNaXZtR1pmOWxoREVUelN5dnFNUEFDa0FhdTRGY3JWeXhMWjhNOGItQmxtMWVmc0lhRUtTRzNNVEtpUFdVVDVaSjlYdTZacFk5clQtUGFzTGRsVUY2SUJCdw?oc=5",
-     "source": "Stocktwits",
-     "source_url": "https://stocktwits.com",
-     "published": "2026-12-12T06:01:40+00:00",
+     "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX3dFaERyeWxxSWNMZDZLYTdlQzNKdTlUOHgzcWgza3EwODZMNjdVZDdLcHlOQzYtZUNKWXFuVXhwQ1RIVWpRdTlZa1doZVZsbXQ3Vmw3OENMX1ZSZDNXemI4N204eDV6MEdLN3BwNkMxckpZT3hMeGcybzNjZ0FJYXh4VEtKYUZ1TUJFZnpSaFEwRTFWaXZmRHNJZW9qWF9JRXd3dUJ2Z3RPUUhMWmdOTjROQU52OC1taHRCXzNJdmItdWNPRXVBTG9lUmxqdWhCUUs2NzRqWGVZU2hPNjlhOVh2ZUNUZUIyeDl1MXB4d1dXMTU4dXBGYWRfUkZvbVhIdUlxemFVM21qVXJzOEE?oc=5",
+     "source": "The Motley Fool",
+     "source_url": "https://www.fool.com",
+     "published": "2026-12-12T11:36:02+00:00",
      "lang": "en"
     },
     {
-     "title": "Nvidia rolls out fresh stock awards amid share rout: What's changing for employees and executives",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRHpWWEZ5TXVJeFdoZ2FLbW0xS0pSYTg0OE1wZUwxU1p4STJ6XzJDcHNpcUZZTUg5U3NEMG5Va2RmMzllOU5LU29tTXBIS2llMmo4LVBSYVJoTldBVzlKTXJmVnhaZkdiQllJdWJ0LWthTFFManlFaXczd252UkRyS2d0WC0zZXRXQzRUOEUxdl9EZVoydm00bml4MG90ODlWbGRXYkJwZHlRWkNCLUV0VWc4elZ2VjFhczZWem92RWhmZHJkSmVFWmt3MTlBaVAzcl9XNkNRazVzbVAtRmdOei15VG5Nd085eDY00gHwAUFVX3lxTE9JYkJ1dTEyUEdOVDZDeDQwMGpVVExNYm9QaThtdnFIbm81WUQyekVsejJlaHlybHJ5QmdwblFuS1hReS1jM2VNTEJydXFnQjF1Z1NZUll6OUtUTUY0eldDeXVIQkJmbVEtRDRfaFNDOFJuOF9fUWc1dl9mZ2ZyVzZ2NTZZalhiNlc3dVI0ejNoaE1YNE9FWWFweXRkeVUtOTdZeEY2OHQzTWpJeVZXWVJVMVBqN0RxY25xOFczTlVPWmpXVi1mYnU1SVVuY25QNHJTbnVHenJ1OGM3bGlXRTdiSU1zUzdWYTJXaUlHN2FrWQ?oc=5",
-     "source": "Livemint",
-     "source_url": "https://www.livemint.com",
-     "published": "2026-12-12T02:38:54+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "“ดาวโจนส์” ปิดลบ 155 จุด เซ่นหุ้นพลังงานร่วง-กังวลเฟดขึ้นดอกเบี้ยต่อปี 70 | ข่าวหุ้นธุรกิจ",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQ2dpMW02S2h0V3dLSnB2Q3dmYkVqMzRQWGFmMzhjS0RCeTFTUmlIWnlfLTQ5Nnc4SEx3UEFxN1R0RlJnSDdqSE1ybUNUTFVyZUxIbEJB?oc=5",
-     "source": "LINE TODAY",
-     "source_url": "https://today.line.me",
-     "published": "2026-12-12T02:03:08+00:00",
+     "title": "‘หุ้น Dell ดิ่ง 7%’ ลูกค้า AI สะดุดปัญหาเงินทุน พักโครงการดาต้าเซ็นเตอร์ ผู้ขายเซิร์ฟเวอร์เสี่ยงรับเคราะห์\n.\nหุ้น Dell บริษัทเทคโนโลยีสัญชาติอเมริกันที่จำหน่ายคอมพิวเตอร์ เซิร์ฟเวอร์ ระบบจัดเก็บข้อมูล และโครงสร้างพื้นฐานด้านไอที ร่วงลง 7% เมื่อวันศุกร์ (11 ธ.ค.) ท่ามกลางความกังวลต่อความเสี่ยงทางการเงินที่เกี่ยวข้องกับ “Nscale” ผู้ให้บริการคลาวด์ AI ที่ได้รับการสนับสนุนจาก Nvidia หลังบริษัทประสบปัญหาการจัดหาเงินทุน จนต้องระงับการก่อสร้างโครงการดาต้าเซ็นเตอร์ขนาดใหญ่ในรัฐเวสต์เวอร์จิเนียเป็นการชั่วคราว\n.\nสำนักข่าวรอยเตอร์สรายงานว่า ผู้ให้บริการคลาวด์ AI รุ่นใหม่ (Neocloud) กำลังเผชิญแรงกดดันด้านเงินทุนมากขึ้น จากการแข่งขันจัดหาที่ดิน พลังงาน และอุปกรณ์เพื่อเร่งขยายดาต้าเซ็นเตอร์ แม้ความต้องการพลังประมวลผล AI ยังคงเติบโตอย่างก้าวกระโดด\n.\nความเสี่ยงของ Dell ไม่ได้จำกัดอยู่เพียงรายได้จากการขายเซิร์ฟเวอร์และอุปกรณ์เครือข่ายให้แก่ Nscale เท่านั้น แต่ยังรวมถึงสัญญาเช่าอุปกรณ์ผ่าน Dell Financial Services ซึ่งเป็นหน่วยธุรกิจด้านการเงินของบริษัท โดยมีมูลค่าการชำระค่าเช่าในช่วงอายุสัญญาเริ่มต้นรวม",
+     "url": "https://news.google.com/rss/articles/CBMikwdBVV95cUxQbmhjVkhtZVdpc1NhbTFUY1BISE5EaV84aHQ1TEJaejNleDZ3Sy1FUXZSRW9OU3U2V01pTXRLSzBoSUEyeFdmc2FoX2tibmc2QU5heU5uTWdPeHBNd3dybnpSX05BNTlOUlRLa0VhbnBMNTZIRnVHNDJCOEZBTmZkQmdXRkFTd29CMHJ5VXBpREJaQzV3YmJRMUdnbDlERlZTaFJEc0ZlQU1vV0RCRDllN3ZiWGNkMkJRa2dQWV9jZVdqVVR0NklzTFAwdVh5U0M1NElqakd1dFlmOEo3d3ViekZ2NXlkUkRTYVAtVFBselF5a2tCZFI5UjZ6OWQ5c1Ezak01Ykp6VE9sWG5adVFLRDNDd1d3VElVd0MxYjBnZTlHbDBRVWFldEJBZlFZamVZUjFNSWFNRFhObDBIVk5xSGdMWkhOR1R6WkJLQU5QVWVkanJ1NUJ0dmNXenlNR2s2TXJVMnpJUmR1MC1CY2ZBNmxuUmZQclF2d2FuM1VBamEwYmljTWZjOWE4TWZDc250d0VIU2JfQU10dXFhWTdXRVZldXlyQzNiSlJNZndOZzI3ckxsemVoUjVpTjJLdmFST09hQ1lJa3V3STlzejF2bHJWMjZVUVA4Rzh4MktwWTdFSnFWd052QjJOZG53ZjlJcUhfQ3VYSTVuTGFiRWFwRV9XV1ozd2RBMU9DTmIzTzhsb05HS3o1QU1OdlVoOS1iZllRX2RzQVNOLVY2Z0haSGpYdTFkQXpydGExbkctc2l2eDNxenMxdFJwdzc1cWQ5Nl9RYVZ0TzlMckNKd2diX1ZjU3gtWU5hY2RHZ1ZUekxWTWdyTnd2S2gwMVp1dThOTnRIR3BPV3NSTGtnc3lXX0dHcW80UVpWcUFTLUhmWGdfTTZLdXZRN25HUFFlV3hkSGRVLTVvckVwczhWUXNqdE5rT3V2Qks0eUZsV0kyeVAzN1FVR0tmRG9sQ1BEMm5SSHFSa2pYV3dFNVh3RjB2czdXWEdGQU1LUjJ0VVVGd3ZybHRCTkZncEc1ME1TcXlEXzJIR0ZfVkFkUS1yWGwyX0w5SS1uMTR2MGtWYTlfYkk4TjZOLVVta2E2LU1hNzg5dHJQeUg3dlZTNGswbkd2ZTY0TzhrU204M1RMNk80Tlo3ZGp6RFZyOVU3VmUySmE3Vlc3RURhYl96am4xLWo5Y1V5OU5IdzZQNmJFaGxaR0QxUlk?oc=5",
+     "source": "Facebook",
+     "source_url": "https://www.facebook.com",
+     "published": "2026-12-12T11:30:05+00:00",
      "lang": "th"
     },
     {
-     "title": "ดาวโจนส์ปิดตลาดลบ 154 จุด ผวาเฟดขึ้นดอกเบี้ยปี 70 ฉุดหุ้นพลังงานร่วงสวนทาง Nasdaq พุ่ง",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLT28xWXByRXB6cVd2Y1BmQ2RIYnUxZE01aXU1cDg5U3VaQjNyT0lXdFVkUGNlaVJUenh2V19JQk9ycGExV29pTGM4eWFaamhKTWJuZEJB?oc=5",
-     "source": "Thansettakij",
-     "source_url": "https://www.thansettakij.com",
-     "published": "2026-12-12T01:42:00+00:00",
+     "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMDlIQnJOVnpVd25uLXVXanU4WHItNnNod3Mtb0ZCVm5Lc2tVVjU0dDlzTFRRa2kwQ0E4MmFsM3VHZ21CVXJpcWN0SHpfc0lUTUhnU0dGenQzc3NCc2owVjlrVmhSQWVfUGdoWkRNa3VLN05oV3JmSnZLRl9DRlI5VzRKN1E1T3gzZVdtTEVlRkMxNzcxQUhfMldCdVJsSTQ1V2hBNHFuemRpakFVYVlZVlo1U2lEd1prZUdUdWN5N2tPejM0UWJ0cEItbmRUVHJJSEdaVDdob1drdlk3UVd4YlJWcDNPd1RWLVNzenQ1YkJiRDl3ZHVoT1JNaw?oc=5",
+     "source": "TIKR.com",
+     "source_url": "https://www.tikr.com",
+     "published": "2026-12-12T09:42:13+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "‘หุ้น Dell ดิ่ง 7%’ ลูกค้า AI สะดุดปัญหาเงินทุน ผู้ขายเซิร์ฟเวอร์เสี่ยงรับเคราะห์",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyaHdtV0NCc3VSMmpUMGN3RGhZRXVfQV9HNGE2UFE2MnE1ZUFsVk4wTi1XUXI5bmRyUGxEdUlqc0d2NnVfcXhSekp2RGxVcE90YlpsY1BZLUxaeFR2M2g0REt1MUg?oc=5",
+     "source": "bangkokbiznews",
+     "source_url": "https://www.bangkokbiznews.com",
+     "published": "2026-12-12T09:00:00+00:00",
      "lang": "th"
     }
    ]
   },
   "trade_policy": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Tariffs, tensions and trade: India's T&A industry fights back",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmt0YmlWeGhCRER2M0U3T1RiWWFiTFdQSklWY004ZXpyWkp5MURDR1djVmFXVHJyZC1uUjFZc0M0dkpERWdUTllOeFR3Q0NPVnpnOXpjdkk1azk4UmZ0OTZLTTVEbzhsRGRQbG5tcTltSUhQemUyRWJrRjVBODB3bTY5UGxhVk9Zb2FJdDNKX3h4Y1kwMUdCQXUyeVRzRlVrU2kya1lFT1ZpaWJwenpBTEpvYnRtUjB6QkVOdGtnWVY2dUNIVDh1eUpB?oc=5",
-     "source": "Fibre2Fashion",
-     "source_url": "https://www.fibre2fashion.com",
-     "published": "2026-12-12T04:01:47+00:00",
+     "title": "Modi Eyes Key Trade Deals in Global Trip as US Talks Drag On",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUE1hSTM4d21zTi1McklZSlZDZmZnUFJ2ck1fWjhKa0JnNGlLRWVaSHU2X0tmR3VDdmxLS1ZwOE9RS0J0MTRxQ0FKclBnVTU1eEUwNUhSN19kdUlTSzJTWEFHYXpTNmFMckpEaVNKY0xCbHNTQnRCZUMydldyWHB2UlhteC1SRTBjLU45MWo2V3VLRTh1Rk81Vi0ycnRIRDVsTVZMV2NyazF5NHdLVkV1LUdZYw?oc=5",
+     "source": "Bloomberg",
+     "source_url": "https://www.bloomberg.com",
+     "published": "2026-12-12T07:54:00+00:00",
      "lang": "en"
     },
     {
-     "title": "US Trade Representative defends Trump’s targeted tariff policy",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDZVS3Z2a3hvSUpJdUZRNHBvQ0hvM1dhTm5leUlDQ0hGMllIdldOYVBqeDBkVmlzaDIzRGlnOTlXWnVjRm1aMzZvcHFjaDdlYnRIZmMtV1ZVTkh5N3lWZ1l3Y0lPV2NDenNHWGNHd3RKS2F6N0tRYVJMTnhCdzBxamx1cG5CMTItQVBxNDNDUVI2bllva1d4dXMydmF2VnZSV1HSAaIBQVVfeXFMUGg2VUt2dmt4b0lKSXVGUTRwb0NIbzNXYU5uZXlJQ0NIRjJZSHZXTmFQangwZFZpc2gyM0RpZzk5V1p1Y0ZtWjM2b3BxY2g3ZWJ0SGZjLVdWVU5IeTd5VmdZd2NJT1djQ3pzR1hjR3d0SkthejdLUWFSTE54QncwcWpsdXBuQjEyLUFQcTQzQ1FSNm5Zb2tXeHVzMnZhdlZ2UldR?oc=5",
-     "source": "Social News XYZ",
-     "source_url": "https://www.socialnews.xyz",
-     "published": "2026-12-12T03:38:52+00:00",
+     "title": "US rules Mexico's factory policies 'unreasonable,' opening door to tariffs",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObk9QT3FRaXA3ajRNdTFTUTBvc3BkZTFVZjRHTVJSUXlla0dvWFBraEsxTnNHV3dkWnpRSGlwbk0zcnNVeVFPX0RHNEEwajg3SVRkSUozRzRoMDgwRUw0RVZ6R1RlblJCTDFLaWpaVkh0MkZmdkFkdlVrY0dvOHpLUndzZ3BnRnYxcURMVjZ6SzdEb1FWUWc?oc=5",
+     "source": "MLQ.ai",
+     "source_url": "https://mlq.ai",
+     "published": "2026-12-12T07:22:36+00:00",
      "lang": "en"
     },
     {
@@ -345,8 +345,16 @@
   },
   "us_stocks": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "Stock Market at Close, December 11, 2026: Nasdaq Rebounds 1.1% but Wall Street Ends a Rough Week",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeThLcER3R2pnTjZvejBHQVE2S1czTEdlRDNqcXlIN21pVmFZU0wyYURhV2pzZWw1VDYtMDZNdEhGU1VyTEVwRmNOVDg0eXhlS2J1b2pfc1pUbndLdmNLZlpjNjF2b1NqOXJ2MFRsajJNdUw0SzlaaHgxdVRMRU51RVZSWTJsSmRVeFI4MDFER2h4eFg3eXZEWFh2VXhGanQwcmpJRmswRG1lbG9mQ2RJblNmTWRPQW5OY2V4UmVGWGJJcGNLYXFWNlppcTRZZlViUEE?oc=5",
+     "source": "Eurasia Business News",
+     "source_url": "https://eurasiabusinessnews.com",
+     "published": "2026-12-12T11:47:21+00:00",
+     "lang": "en"
+    },
     {
      "title": "ดาวโจนส์ปิดตลาดลบ 154 จุด ผวาเฟดขึ้นดอกเบี้ยปี 70 ฉุดหุ้นพลังงานร่วงสวนทาง Nasdaq พุ่ง",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLT28xWXByRXB6cVd2Y1BmQ2RIYnUxZE01aXU1cDg5U3VaQjNyT0lXdFVkUGNlaVJUenh2V19JQk9ycGExV29pTGM4eWFaamhKTWJuZEJB?oc=5",
@@ -357,18 +365,10 @@
     },
     {
      "title": "Wall Street Tech Stocks Bounce Back As Oil Prices Slide",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVhsX2tFZ1ViMWhBTUdfaVpCSEc5bUN5N0t5V0gxcEl0SUtId2kyNmpJTV9mbmptbG9vTHVZaWRtSEFTR2h0emxpWHhROUE4YlVMQlVaWlhmZTE0dFBJZ3RBdktnOS1QQzgzN0VreENyQXFPZ0QzRVNJd1pPX19aTlJzbWxmQ2llY3RFLVpxalctaVpGYzdlVzdITHRmb3N5S0E?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQSTdvZ3JHWmFfcWxFWHd1VDlJTjhKeUw3Y1EyRVdCVGRYTU5YRkJqQzZIUnR5SHFSSFdSbS0zdzhYUzJDT2R3bXBna0ROWVNtcnZkRkZFNEpzMkttQS00OUVuTFlpbjg3N2NqeVRGMjNza3ZxZEE0RWx5WGdreXhRaEgwanIyMWY1TXg0ZkFVMkZocld6VzM5MUotSEhPcEQ5X3FVcDJBREhqNjFHLUdxcnlXMTdleGJaN2hPY3dMSld3N1hHYmgyN2pQbzI0aEFFZThSR3FWSDZrN2dROHNyTkozNVJuMTNCSmNXaGRwTE5LOGpsdm9vNUszM3NDOV85anc2ZGxWN3JSRGlSc05yMS1uTDViVnd1dFRZcWFrVlRMQkNhMWc?oc=5",
      "source": "BusinessToday Malaysia",
      "source_url": "https://www.businesstoday.com.my",
      "published": "2026-12-12T01:00:00+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Wall Street catches its breath a day after AI shock… Nasdaq up 1.09%, Dow down 0.31% in mixed finish",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwaVJkZGk2TUxWSFlMVDBjSktlLWhQbGNHZmx2N0xGdmQ5RGxlVlc4dl9UZGxLRE5SeEYwMFJIdEVBcmhYUmo5NkVpamdDNFdjTjVBWkdqZEpmc2I0d2JnRA?oc=5",
-     "source": "www.theconnectmoney.com",
-     "source_url": "https://www.theconnectmoney.com",
-     "published": "2026-12-11T23:28:00+00:00",
      "lang": "en"
     },
     {
@@ -383,22 +383,22 @@
   },
   "set_foreign": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "With prolonged losses in the stock market, VNDirect experts recommend restructuring portfolios instead of waiting for cost basis to be reached.",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWHRYbkIyODVRek5KTE1POWhSSG5zT2U3RWt4QzVTbDFtSUdxWjRyTXQxNUY0cDcxeU0yZnp4aUJzbHpIR09GLWdxRC1qNWtWMDBzX0lXMVhTSnU4VlE3M1NUalpxYzRkX0ktLXlsR3ZEejZhZkRvbVpNaW1GN2ZldVlHbEVaMWc0djJUMS1Uc3dMMUJ0ZmgxNnE1LVlDSnM3VmNTbUFkYjY3dnlDUnBiX3BFVjhTN0VMT2FRRDdBM2VLZGNKQkI1bVFPMmVZZUhELTVoVUZGMA?oc=5",
+     "source": "Vietnam.vn",
+     "source_url": "https://www.vietnam.vn",
+     "published": "2026-12-12T10:22:53+00:00",
+     "lang": "en"
+    },
     {
      "title": "Thai investors fetch $1.69B in dividends from Vietnamese companies",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFVFWmVKVkdMYWhVU3ZiTVdxMS1UXzZjTW1tQ1JORTlsREx6R3VhaTNSdzlTYU02MVJfbHc1T2s1c05nUVVvSGJSYnpDallobDJIXzd0T1pPX3JMc3d6VGRfSEFUUlFOOFYxXzNZdkFvNTEwYWlDUllCYmtia2l3LTFURnNoOG8wcE1Xc2hUbWd5NlFRamVSSVQ4R3BsSjhIaHZGYzZCeTlHZmhwdnJvR0V3Ul9rUm5IWGlaMEZQVGxVM0tQ?oc=5",
      "source": "VnExpress International",
      "source_url": "https://e.vnexpress.net",
      "published": "2026-12-12T06:16:51+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "US Equities Rebound on Falling Oil Prices as AI Spending Fears Hit Global Tech",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVg1d1piOTM3bzJhcFdjMFliZ2ViczVOZnAteUZiYlJMQnlNcG9sd1hPOHczRGtqVTU5ZU5CQXhIWWdBdENURTQ4ZEFzUm9QODZkUFNNcGR2VnNUUkkxMzN0bVpKUXpPNWlvY1lEYUNCdVBsakNKOVpWRDI3eXVSY1M0UE5WYUJJNlZMcG8wVi1SNFdIVTRNNzI5X05aS0JNc1htT25OS21ra2I2WGRhbDJpTFd4OWxHaVFwODRNYXpLVi0wQ29uWWx3d2Q?oc=5",
-     "source": "Thailand Business News",
-     "source_url": "https://www.thailand-business-news.com",
-     "published": "2026-12-12T05:50:14+00:00",
      "lang": "en"
     },
     {
@@ -421,46 +421,54 @@
   },
   "baht": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "เช็กเงื่อนไขใครได้บ้าง ธอส. มอบเงิน 1,000 บาท ของขวัญปีใหม่ 70 | มุมข่าว",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NV1Z1VlFFM3pqQ1pyRkV2ZC1VU1BkX0xMSDZjcWYzcFFTVFRjRld4NUtvX1RfaEZEMTV5bDdpM2JFeW9paWpsM0xaQnB5alF6c0JwY1ln?oc=5",
-     "source": "LINE TODAY",
-     "source_url": "https://today.line.me",
-     "published": "2026-12-12T07:02:03+00:00",
+     "title": "ธอส. แจกเงิน 1,000 บาท รับปีใหม่ 2570 เปิดกลุ่มที่ได้รับสิทธิ ยินดีด้วย",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Vnp1RDJIbXZKTHdMcUFqOUJfSWFQQ0FtNlg1a2J2RV9hQjRaU3djWEhjUURDRGpqeDR2eWgyZDVaM2ZLYlpfRWN3YTNDS3lsMXh3Q0lR?oc=5",
+     "source": "สยามนิวส์",
+     "source_url": "https://www.siamnews.com",
+     "published": "2026-12-12T11:26:22+00:00",
      "lang": "th"
     },
     {
-     "title": "คาดเงินบาทสัปดาห์หน้าแกว่งกรอบ 33.60-34.30 บาท จับตา! BOE ECB BOJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KTHg0UF9MajVSajJ5Rnh3Z2cwRjlHSTlOd3NFN3VuejRhRVg5TUl2b1A1Z2dDU2xLaUdpUUlPWW1RM3pwVTZOOHVmQjdPZk10SmxUVWFYdVF5c0FxaDdIMG5DQ0N2cXJQdGl0Wl9mYm43QlBwNjNVQQ?oc=5",
-     "source": "The Bangkok Insight",
-     "source_url": "https://www.thebangkokinsight.com",
-     "published": "2026-12-12T06:35:41+00:00",
+     "title": "KBANK คาดกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ-ผลประชุม BoE-ECB-BOJ",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoeGhGNTJweVYzaW96RndqVVpvY2hEVm90UnNVTlNndXBiZFZ6cl84V21KelJ0N18wSUdwUXo0RGJrUk1ZMzNTUVZ3VFh4WUJh?oc=5",
+     "source": "สำนักข่าวอินโฟเควสท์",
+     "source_url": "https://www.infoquest.co.th",
+     "published": "2026-12-12T10:37:06+00:00",
      "lang": "th"
     },
     {
-     "title": "Iran's CBI releases official foreign exchange rates for December 12",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoNWdzUlliY1o5OEZhcWY2TVFlbGdNaTdfcTBiN3VHekFyUTRwT0tCS0xWVkhJUXdkUmtfZWdvZ0JOTXJrRTVEa3hidWUtWkk?oc=5",
-     "source": "Trend News Agency",
-     "source_url": "https://www.trend.az",
-     "published": "2026-12-12T05:48:28+00:00",
+     "title": "บัตรเครดิต ttb จับอินไซต์ใช้จ่ายปลายปี มัดใจลูกค้าเลือกใช้บ่อยขึ้น ส่งแคมเปญ Unlock Bonus รับ Cashback On Top ทุกโปร สูงสุด 1,600 บาท",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnVjJVNF81Y0prSlhRNjF6WmY0eFhEM2ZGX2ZkcEZvZC1ZdmlwRnVxbW1zQy1pcEhsSGtSTlNGd1JGamN1TEc3NVIyRHZPVVA2eFdJZHJ5R3kwWVpMVEJF?oc=5",
+     "source": "Brand Inside",
+     "source_url": "https://brandinside.asia",
+     "published": "2026-12-12T08:06:29+00:00",
+     "lang": "th"
+    },
+    {
+     "title": "2 travel firms report 17.56m baht loss over Tomorrowland tickets in Pattaya",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0JHTEZHY1NMWGV5a3o0YmpyQzZ2ckg3WnQ4VHhHcEluYjRQOENIN1V5T2lMQ0cxYXM3NE1RY05JUlV5ajBLSXBoczdBS0FBajY4NnVvMWhpbjRNY0JGYWV6dzZzYW1UYUljUmtMZ2htMmhycEI4aWV4dDVBUUY1OW9CXzItZ0N4b2hqZ0Y0Zw?oc=5",
+     "source": "Thaiger",
+     "source_url": "https://thethaiger.com",
+     "published": "2026-12-12T08:02:27+00:00",
      "lang": "en"
-    },
-    {
-     "title": "ราคายางพาราสัปดาห์หน้า จ่อขาขึ้น กยท.เปิดกรอบยางแผ่นรมควันชั้น 3 แตะ 90.20 บาทต่อกิโลกรัม",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pN052MzV5M3Q4QzJwV24wYldEZ2VwaTUzR0d2UmFFLW1SRlJfamM4eXBDc3VFM1VvQUZhdnFTeTRVWnVlbURNMjJoWVpvZGpJUWo3R1RJX2s2dzBUT2F0TklBVDhLQ2JlSDlrRWhR?oc=5",
-     "source": "Head Topics",
-     "source_url": "https://th.headtopics.com",
-     "published": "2026-12-12T05:21:00+00:00",
-     "lang": "th"
     }
    ]
   },
   "bot_rate": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "ชี้ชะตาดอกเบี้ยไทย หลังเฟดปรับขึ้นทิ้งห่าง กระทบเงินฝาก-เงินกู้คนไทยแค่ไหน?",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55WVM0S3RKY3BSaDdBNWpzOFVCMkNURGRfSHN5MDVJQkdOcXZNRWU1WUwwQzl3el9zR1BRdHM5aWpTS0UxVzZjU1llc2RFd053N1FF?oc=5",
+     "source": "เดลินิวส์",
+     "source_url": "https://www.dailynews.co.th",
+     "published": "2026-12-12T07:53:00+00:00",
+     "lang": "th"
+    },
     {
      "title": "คาดเงินบาทสัปดาห์หน้าแกว่งกรอบ 33.60-34.30 บาท จับตา! BOE ECB BOJ",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KTHg0UF9MajVSajJ5Rnh3Z2cwRjlHSTlOd3NFN3VuejRhRVg5TUl2b1A1Z2dDU2xLaUdpUUlPWW1RM3pwVTZOOHVmQjdPZk10SmxUVWFYdVF5c0FxaDdIMG5DQ0N2cXJQdGl0Wl9mYm43QlBwNjNVQQ?oc=5",
@@ -484,21 +492,21 @@
      "source_url": "https://www.smartkarma.com",
      "published": "2026-12-12T02:20:39+00:00",
      "lang": "en"
-    },
-    {
-     "title": "ตลาดจับตา Fed คืนนี้คาดขึ้นดอกเบี้ย 0.25% ลุ้น Dot Plot เปลี่ยนเกมลงทุน | Thairath Money",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44cnVHY2x3RTkzbDc4cHljUWJldWk2RE1oazN4eHdUNG9jSlQxT0Vyb29uNkpiWENqZVpEVHc5T2RMdXJ0RHBXWXFTVVN4NGdXVkZJVnpB?oc=5",
-     "source": "LINE TODAY",
-     "source_url": "https://today.line.me",
-     "published": "2026-12-11T12:52:11+00:00",
-     "lang": "th"
     }
    ]
   },
   "thai_politics": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "หอการค้าไทย จี้รัฐรักษาแรงส่งเศรษฐกิจปี 70 ดัน 7 อุตสาหกรรมหลักสู่ Second Take-off",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aVmI1ZElramlFZkZCVEswUDIwOW4xYjk3WGp5M2hYNFFsQ2hSQjFMZElQd0Y4N05DcUZhNXliUU9GYjNrTDViRktEMGlRMVk2UFB5TmhreG5JYU1HRUZqTEtR?oc=5",
+     "source": "efin.finance",
+     "source_url": "https://www.efin.finance",
+     "published": "2026-12-11T08:22:36+00:00",
+     "lang": "th"
+    },
     {
      "title": "นักเศรษฐศาสตร์เตือน “สหรัฐ-ญี่ปุ่น-ฝรั่งเศส-อังกฤษ” เสี่ยงวิกฤตหนี้ปี 2570 หวั่นลามเป็นโดมิโนทั่วโลก",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByNTU0ajR6WVlWVUlvdGp0ZVhwNFhjRVdPX0E4R002Um5lS1NST0hONWNNMFZnbTgzM1pmSVZZOXBueU96OVVjNWs4Rk1lWlR2ZVVVZFZB?oc=5",
@@ -522,73 +530,73 @@
      "source_url": "https://observerid.com",
      "published": "2026-12-10T08:17:00+00:00",
      "lang": "en"
-    },
-    {
-     "title": "Thai domestic tourism to grow 1.1% to 207.5m trips in 2027",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zUmhZYzFBMWJwOUp5bEYtM1hXb3luVVItVGNUV1FrSjBlQmN6SHBnUVlQdHp1WkFESG1ObTc2V3YtbWt1dmJCMVRzTjQ1TEVXMXNxZ285YXhSZUFFb1BhMDFn?oc=5",
-     "source": "Nation Thailand",
-     "source_url": "https://www.nationthailand.com",
-     "published": "2026-12-10T01:24:00+00:00",
-     "lang": "en"
     }
    ]
   },
   "thai_earnings": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "WEGE เร่งขายทรัพย์สินอสังหาริมทรัพย์ เลือกเป้าหมายระดับปานกลางในปี 2027",
-     "url": "https://news.google.com/rss/articles/CBMitgZBVV95cUxNVF9SNHh4aHBJOGtNcXhybFlyMFd2bEFHZjBmcVJNd3BOa1VPMHhhQ3E1YWxWOHVzaEtpNVRPX0NxQ3pZUDlNTVdDUU9yQ005eEhtU2E4bnJrZGRsZzlEMHFxVVk0R0pTV0k2eGhONHNEb2FEdTNjMVpTX1RFd2xWVkpuRW9SeWJZamRTN09VMnVxX25sNWZaWXh4dFo5ZG9hYWM5YTBYdDFJaFFDbFJ3RTJEZGFXVG95dGxpM1ZMVWFFU0ZFWmJ1T1UtdUJWQ2FtNlpwMkY2UEVVQ2xEX2RNUUNxLTB5ZndXRkR5WE9ueWlJZjQyN2ZFT01Galc3SUpCR09Lb1dkRXJhN0NGbW9PY1k1LXUyYkRPUlVBcVdzZmJPc0VWTFZseURFeXFOb0RpM2cwUzJnS2xudnhDNVNBZkRpZFlseDVjUkVnX0JrQmx4ajhYRkdUYlhocmlheHozUTMtOGplVzJJeEF3Z3ozSTFmMUhlbW5PV3d1YUlULVNEdGk2bG1STjQ1WEpLQUlfMmZOM2czUVRFRlE0STZJMzY0dHNyWlFINkFkZWFzRGJJQ01rRVBINkxlNTRvelh3b0NIaE0wNmpSdXdQMFp1VVlzbkVLT2VsT2hqd0UxcjhhU3RldTZ6cHZCWDJkendRY2RhOG5NUEl3bEVReHhmSzJ2cnp5d0tCdGN3aW5RX0RsOE1oakZFNl84UjFfYjR6R0Q0cG9Fb3VSSnNQOUhuZGRmY01aZi1Uc2owR1djX25SbHNkTXVtbTNzLXFKc1N2ZVJZYmN3M2pUVkJ2aGVrWDdNN1llTXpxVTZvOGU3bHM4RFVyN3I4VTBuNjRDMlVaMWp0bjlSd1FIc3ZHWTh2ZnVLMUFmTjgybTNTVXRZa2pwWUttRTRvangtbnJxaU9xRkVJOTB5WTB5WF91anlDOFYyaENPZUpyeWJrd1ZobTBpUW1qd3lwaFl1Y1BjQlVVRHI5OWl4a3QtQlhndlNJVkpXSkh6eGlzQUlvRmtTNzlDVmY5X1QyanJVYlQwQzdLRFVZYXJwQjBSTk5sWWotVkVWbUx4NlBmQ21yaWxjMmJ2SXlVSnc?oc=5",
-     "source": "IDNFinancials",
-     "source_url": "https://www.idnfinancials.com",
-     "published": "2026-12-11T06:06:44+00:00",
+     "title": "หมอปลาเปิดใจโชว์บิลรักษาน้องกอหญ้า ยอดโอนจากฝั่งกัน จอมพลัง 2.7 แสนบาท น้ำฟ้าไหว้ขอโทษ",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85aHlUc3VuUFBaVUhFaS1kVHpfeGxOaENaQzAwWHd5Rzk5UHZ6blcya1pheHJPaFhCVUs1LXJ2SUVOSktQVExaWmRiZldBM3p0a1NXNXNFUE9nb3phNjZrMjJjZHFESGRvWUVScWJ3?oc=5",
+     "source": "Head Topics",
+     "source_url": "https://th.headtopics.com",
+     "published": "2026-12-12T09:49:00+00:00",
      "lang": "th"
     },
     {
-     "title": "Tomorrowland Thailand Kicks Off as Brokers Highlight ERW, CENTEL and AWC",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEcThDeW9FakY2T1p3OVlpZjVScEJKQ18wREVKVkFnMnYxTS1uOFZkTkh5eUNJZ3ZJd0lpQzN0cndnR2M5R2psVmZ5bHViYjhoY0txYWRNVjlSNWtYbnZoaQ?oc=5",
+     "title": "Thai Stock Market Outlook on 12 November 2026",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNTM5SGNxanhsb0xSanNFejBzTGpkRjdnMy1kc3JQcXp3LVJROXFRQlU5b2dTaHQwbEU4NTB0WTVlTlZISmZyNmxETHkyUE9Ia1FTel9odDhtSUZmTFNEaA?oc=5",
      "source": "kaohoon international",
      "source_url": "https://www.kaohooninternational.com",
-     "published": "2026-12-11T05:47:27+00:00",
+     "published": "2026-12-11T13:59:05+00:00",
      "lang": "en"
     },
     {
-     "title": "“ฟินโนมีนา” เคาะราคา IPO 22 บ. ขาย 60 ล้านหุ้น เปิดจอง 14–15, 17 ธ.ค. จ่อเข้า SET",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4aEJnLUVFZGFiWVUyZnNEUC1tMmxuSV9nenJiM3J5VDhMVUhXVWNnR3laLVR0Nk5aaXB4NFFVSGVxN2lpNkRaVEplbEg2YUo0UDgwa0Nn?oc=5",
-     "source": "TrueID",
-     "source_url": "https://news.trueid.net",
-     "published": "2026-12-11T05:30:00+00:00",
+     "title": "หุ้นไทยปี 70 ลุ้นฟื้นตัว โบรกฯ เคาะเป้าดัชนีสูงสุด 1,764 จุด ชูหุ้นปันผล-Value Stock รับความผันผวน",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNG0zcmhsb1dMUXpuV0hoQmFwRk9yel84blZyaGVZS0VIcTBLNmYyczQ0ODRUcEppdjlZTmtzYURHcjV5bXlYWUo3NHVMbFlfT3V0TnFYd2xBdS1tTWludTJtY3VJNnF4bEE?oc=5",
+     "source": "WEALTHY THAI",
+     "source_url": "https://www.wealthythai.com",
+     "published": "2026-12-11T11:52:09+00:00",
      "lang": "th"
     },
     {
-     "title": "GPSC รับอานิสงส์ขึ้นค่า Ft หนุนกำไรปี 70 โต 18% โบรกชูเป้า 65 บาท | ข่าวหุ้นธุรกิจ",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qRFFmX3RjNVZvTWI3NTNaaEdvcGMxWVVhd1JFdzNGWjVWaGZDakU3eDdMSlFCV21tNTBpYnFvOUNOa0xuSUZjQTZlTWltZk9Eb3g4Q2JR?oc=5",
-     "source": "LINE TODAY",
-     "source_url": "https://today.line.me",
-     "published": "2026-12-11T04:51:21+00:00",
+     "title": "บริษัท DHG Pharmaceutical (DHG) จ่ายเงินปันผลระหว่างกาล 60% และกำไรในไตรมาสที่สามลดลงต่ำสุดในรอบหลายปี",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZllTSlpkdTdmbnZOTWlqQlJGY09nRmhGaW1xclB2akJHQ0llcHIwV1hqYlR6VzJrZEJrVzB1ekh0SHZtalFsRXd3TC1DMXFwa1EwajZtdVl1T0tnRjdhVzZvbVlPbVVaTGZMS1ZaRHFqOVhkdHJGY0ZmU1lMWHBDemhzRmJ0SWFhdkdPZFhscVJQSUFMWk4taXo4Y2VjUQ?oc=5",
+     "source": "Vietnam.vn",
+     "source_url": "https://www.vietnam.vn",
+     "published": "2026-12-11T09:46:14+00:00",
      "lang": "th"
     }
    ]
   },
   "china_tourism": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Why a Chinese Fragrance Manufacturer Built a Prix Versailles-Honoured Museum",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVBCXzlJQm5vUmZJV0J2eUxQcjdpaFhGSHRjOEMtV0xSS2EweU95OXNTZUhya0tyaGhQWUxpZ1FmZkUybE05bDhDWUk4RTR1RDMzaHBLMUZXdjRPTEpYZE5PeTByU2VESmpMYTFPNk9OUm01ZWlKTXc5cTZ2MXhrUmNraUZQYVAwN09GOWEweUx4Y2E5T19QT3lsWGdRdE5JYzNRVWpDdmNHcWNBSE9GWnFMV3l3OUVOYmRtaEdfVUo?oc=5",
-     "source": "Thailand Business News",
-     "source_url": "https://www.thailand-business-news.com",
-     "published": "2026-12-12T06:44:54+00:00",
+     "title": "UPDATE: 'ว้า' เริ่มขยับ ยกระดับการจัดการเหมืองแร่   เลขาธิการ UWSP เรียกผู้ประกอบการเหมืองกำชับให้ทำเหมือไม่ก่อความเสียหาย ย้ำ ฝ่าฝืนจะดำเนินการตามกฎหมาย ท่ามกลางแรงกดดันจากไทย ปมสารพิษข้ามพรมแดน\n\nวันนี้ (12 ธ.ค. 69) เพจ  Wa News Land รายงานว่า พรรคสหรัฐว้า (UWSP) ได้ยกระดับกรมบริหารจัดการอุตสาหกรรมและเหมืองแร่ขึ้นเป็น กรมบริหารจัดการทรัพยากรธรรมชาติ และกำหนดให้เป็นหน่วยงานระดับส่วนกลาง ตามแถลงการณ์ที่ออกเมื่อวันที่ 4 ธันวาคม 2569 \n\nWa News Land ซึ่งเป็นแหล่งข่าวใกล้ชิดพรรคสหรัฐว้า รายงานโดยอ้างแถลงการณ์ว่า การยกระดับครั้งนี้ มีเป้าหมายเพื่อสนับสนุนการพัฒนาในระยะยาว และเพื่อให้บริหารจัดการทรัพยากรธรรมชาติในพื้นที่ได้อย่างมีประสิทธิภาพมากขึ้น อีกทั้งยังมุ่งให้การขุดค้นอย่างเป็นระบบ และ การอนุรักษ์ปกป้องสิ่งแวดล้อมดำเนินไปอย่างสมดุล\n\nการตัดสินใจครั้งนี้เป็นไปตามมติของคณะกรรมการประจำกรมการเมือง คณะกรรมการกลางพรรค UWSP ก่อนหน้านี้ในเดือนกรกฎาคม 2569 เป้าอ้ายคำ เลขาธิการใหญ่ ได้เรียกผู้ประกอบการเหมืองแร่และนักลงทุนเข้าประชุม ที่ประชุมกำชับให้การทำเหมือง ไม่ก่อความเสียหาย และปฏิบัติตามข้อกำห",
+     "url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxQZkw4QTd6UXhzc0VmUFU0YS1GXzh2S3BaZGZSTjByRFNHamprSkFuT3Z1SU82YzVwY2R4c3lHQzZObWtRdUZpaW5YU0g2SHRQSGpId3hLUzdld1V4bHJEWENoRW8xVjNrNTZfcUpJdlF0MGdwdk0yTW9YVUNzMFZfWlNpZkdCSXZLXy1jOHdabG0taHlSbEZ2VXlISHF6dUpNLS0yR2lxY3hTMlhoQmgtTUNaU1J6UmxiVmsxeE4wU1RHWTNodzIyZVVLUnNoZUI4ODNYS0tPRGpIcVVfaWFXZmFPcWFFUGxmV3JNLTY4WDdfSVBBaFRtZElHV2RsN0hsbEZuY3BGbmRWamlDNy11NDVwZFNEc3I2N0VGRWZ4dU55X3dSbzBaUFRNdzAyRGt1TVdkbU5ZZEpjSElTYmxfM1JXdG51N0lqWW80YXVDWVp6T2VZMWNaVlpWRlNLVEMzbFlNZHN4T1A3bGgtRHFuNWFYcGVJX2VOUWJCUl9RNk9xTVBEUTBURWFac2gxNG1GeUVmS1NGRFNibVhxZFRmSmh0UWJzU2k4a0ZBZjFMZ1JZUEY1b1VJLXdmWThzRS10VlR0eW82cko1cEJlc1hwSy1pZXB1OFZJcTJ4WFY4ZTdpdXRBNU91ZklYNmtSSmV2YncxSjZiaGl6djV5Z3QxQXN4UWF4ejRIMFZ2OGFuQnhZckFYcUFLOEZIR1NIWnFIMEo3a192UzZZR3Jnc2FwT294Q3JUeHlyMXlTaUZscFVvc1JRbWVUTWZ6bFJGMDhKVnFvRnZUdE9qcW9aZEhaNi1BX3UzTmdtV1laMlQ3clNpRW9XR1A0ZWp3ZXd1YTcyUmxSVWVMNUtzbU00aUNSZ1Mxa3phM2xSS3hmN2htRG0tcjJhdFlfTElaWWRmNDFMSnhtdE1jc3VUN3FqSlRCQzRJSURwR1dqWHI5Z2lhcmJwRDRoSzUzd04waEpkR0Rqdi1aN0d3Mm96b3owcTFNOFdfSUxMSW0yVkxVVkM0dFZsQm5MaVNIOVdYU1c2UmFpdTZYNG1ONGVCbGhBaGZ3MDFlNVBMTTRSRXpyS2lHVWsxNnRNS3VWWklwbXdsdl9KRFpDdGFNTzhPdDJnZUREUE53eFVZR3lsNkFQMUNCak5wQzBaRnRXdERiT0l2ZFBsQksxSFFKT1Q1clVyblExVlZqWDl3Vkk?oc=5",
+     "source": "Facebook",
+     "source_url": "https://www.facebook.com",
+     "published": "2026-12-12T08:33:46+00:00",
+     "lang": "th"
+    },
+    {
+     "title": "Malaysia’s China-backed East Coast Rail Link begins operations",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3pVbjM3bzJEMGVZSWkxLUxBYjRjSG5zRjdRb2pwWWRtVHc2T0hBZE5QVmVmUDFlNnZrX2htQzlOeE80YUREeVhFZldhZzlFdkthM1J3elgwSnZCRGJrb1NYNEk5d0N6dF9sWjZOM050c0dHTXBSa3VON2JzT3ozMF9KRjl0NV8zRUNoVVczaVgyblpXdnc4TldieW9lU2RVcWlQbzRJdFYzckJvaHJtLVVONjFCUmhtZGVCQVlVZG4?oc=5",
+     "source": "The Straits Times",
+     "source_url": "https://www.straitstimes.com",
+     "published": "2026-12-12T08:00:00+00:00",
      "lang": "en"
     },
     {
-     "title": "Doosan’s US$136 million investment in Thailand bolsters the nation’s role in the AI server materials supply chain",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbzJ5TDdZZVdLaHZ2S2lCSUlFUS04NU1UWnNoUmpnZ1F4V1liMTItUzVYdTF2T1VMak14R0VGRzY3TFRod3J1V0o5V1p0NDBRUERfaDhrNVFDRmV1X0RmRl9RVlBnVGxROXhsMlJYQlF0WUpGbEFmaVZVMExzT3FPRGtSUmVhY0paNW1DTGxjR19zOGtwb2lrMDQ3R3RyQUJYZzBXelY2bzNkRHVUNTQzOUR5V0hWSy13U1QyTVQwYV9VNGNrc2lHRzNnSDhUTXhscU5CUXp4RHVCQ09JcldxNkJaaGM0RXczQmhRaEhXRTNVNkw3dHRhbA?oc=5",
-     "source": "Thailand Business News",
-     "source_url": "https://www.thailand-business-news.com",
-     "published": "2026-12-12T06:09:58+00:00",
+     "title": "Technology transforms China's appeal to international tourists",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfcGQ3UlZnaGR2U2Q1bjBYU3lmcUQ1NU1TTml1cmpiX0ZrT3RwWGl2dVR5UUVyVk9RaE0tUlBRUG5SOWQwR041aVktb1pWcWRHZFM1dWRrckxHY0dlOG11czVna3ptV0lTcS1Hak00a0FkYzR2Slk3Y2pWNTFwQQ?oc=5",
+     "source": "China Daily",
+     "source_url": "https://www.chinadaily.com.cn",
+     "published": "2026-12-12T07:43:05+00:00",
      "lang": "en"
     },
     {
@@ -598,20 +606,12 @@
      "source_url": "https://www.hfocus.org",
      "published": "2026-12-12T06:01:41+00:00",
      "lang": "th"
-    },
-    {
-     "title": "ถอดมุมคิด “โฮ กวงปิง” ผู้ก่อตั้ง Banyan Group กางโมเดลขยายโรงแรมทั่วโลก",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VM05sN2NxM3ZsOUp3R0xVX00yTml2RHpVZGRPQk5sa2NMcU1uSGRTcTZ5WngzY0dKUi1DUDNzV0xCU2Ewd3IxbG9YQmQ0UDB6LXh2MmloLXlEeWZ3SGlXa1hn?oc=5",
-     "source": "Thansettakij",
-     "source_url": "https://www.thansettakij.com",
-     "published": "2026-12-12T05:43:16+00:00",
-     "lang": "th"
     }
    ]
   },
   "thai_exports": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
      "title": "ไทยขาดดุลการค้าสูงสุดเป็นประวัติการณ์กระทบทุนสำรองและเงินบาทอย่างไร\n\n#ขาดดุลการค้า #เศรษฐกิจไทย #เงินบาท #ทุนสำรองระหว่างประเทศ #ค่าเงินบาท #การค้าระหว่างประเทศ #วิเคราะห์เศรษฐกิจ #ข่าวเศรษฐกิจ",
@@ -630,41 +630,49 @@
      "lang": "en"
     },
     {
+     "title": "GDP ไทยโต แต่ฐานรากยังฝืด SMEs 1 ใน 3 ไม่มีกำไร-ขาดทุน GenAI แย่งงานคนอายุน้อย",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGandqZTJYZEUyY3BBemJacG9jN014V2RyWUNQb1NHUjNaYVREVVo5WE1rYlJvVmktWmF5UGRRNVAtV3lfMTFZTWxPTUtRU1BUVDhwWjI2aVRVVzN5Z2c?oc=5",
+     "source": "อมรินทร์ทีวี ช่อง 34",
+     "source_url": "https://www.amarintv.com",
+     "published": "2026-12-11T10:02:00+00:00",
+     "lang": "th"
+    },
+    {
      "title": "Thai Enquirer News Summary – December 11, 2026",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdGRLb2lXSjZLaWl6TUVlVHBhU1JMdTY4UjlkR29LMVRNcWh3OVlXUXh3Z2JnM1lnUXNqVWZES0pBMko1cnh0ME45M2dFRVpHelFoM2JsY1BLWlMyS3oydjRUMnJQN0Z6ZnpVSnlLa1JqY3JLbk5BaDhhMENxUU5ITFkxMDlWUQ?oc=5",
      "source": "Thai Enquirer",
      "source_url": "https://www.thaienquirer.com",
      "published": "2026-12-11T01:47:16+00:00",
      "lang": "en"
-    },
-    {
-     "title": "SCB EIC เปิด 7 ประเด็นร้อนปี’70 กด ศก.ไทยโต 2.4%",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOMlpYcTQ3bE85VjNTYjdha0NwREpQRzhkZERSekgzX0VMSXlYWlRITGJPWHZuZEJnTjVxUHlpOEtta09YcExuM3cyLU1DUDdVRS1EQTVrWlMyM25TVTBWNy11VUlZcm0zeFE?oc=5",
-     "source": "มติชนออนไลน์",
-     "source_url": "https://www.matichon.co.th",
-     "published": "2026-12-10T02:47:51+00:00",
-     "lang": "th"
     }
    ]
   },
   "gold": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Gold rebounds as dollar and U.S. Treasury yields decline",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tN3pGUVljcTZ6Q2FJM2h4RnpGNWJDemxTS050ZW1yWE56dUMtQjA2dTZ5eEtBMFEtQ3ktSXJBOTU5SEJpMlRsOEowaDI?oc=5",
-     "source": "سانا",
-     "source_url": "https://sana.sy",
-     "published": "2026-12-12T06:40:04+00:00",
+     "title": "'The Worst May Be Over': Should You Buy Gold Now? What 2027 Price Forecasts Show",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNG0tQllYcDB2RnRBYlRsbW16X05IeG9TWTVIeVg4cXd5eEUxY0piaWRjZkxTWTU4VlpZRnU1VkFvQjhrejlJQi1TSERNR1VVUk5fSHdPeGo1NjVPRXlTRDZNemxNRnc4R1ZQRTZfUjlndzBFTDZBZTJUZWZ4OXN5VWpLTnZualRfOUtRUzVZQnh4N0I2ZDU1ZmxGOGhXOTJPX1FOaUE2aS1LYVVVVmRqRXl0MmV6SG1f0gHAAUFVX3lxTFA5WTc5WkZWRHVaa1lYbjdCNmxmQ190VTVwVzhNQXB2WHJPMHJmRmRsMExjTWlBMEczLVlUNy1sdkZBeGtMclRxWF9ldGo2UkJiOHlCNVVEeGYyNjlnZ3lNbUlqaXZabC1yMkphWlVCeXRFdzMtWU03aUZzS2IyeERrMGhaVG02QzJyT1A2Vk9kMWNadmRjNjZ3OTVKRG94bmtpSC1TekpsTHhyS1RKRnlrVENGTUdGWEdiWUo1WGM2OQ?oc=5",
+     "source": "NDTV Profit",
+     "source_url": "https://www.ndtvprofit.com",
+     "published": "2026-12-12T11:20:18+00:00",
      "lang": "en"
     },
     {
-     "title": "Gold prices add 0.52%",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHczUEc1ZklNT29LdVBFQ2UxbTdNcDlXUlVQRHVuU1I3dkxpQWdONGZFb0g0bGlPTmJEbWNHUzFaS1lPdmlXdEJoM3VMcDB4RXBxMFBRTEp5Q3FmeTJocTEzT0dNNDZiOS1TRW1HMXdXSlJFQ05PM09aN1JJandSbjRJLTNZZw?oc=5",
-     "source": "VnExpress International",
-     "source_url": "https://e.vnexpress.net",
-     "published": "2026-12-12T06:14:29+00:00",
+     "title": "อัปเดตราคาทองวันนี้ 12 ธ.ค. 69 ปิดตลาดปรับขึ้น 250 บาท ทองรูปพรรณขายออก 60,550 บาท",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2WmN6cGJtelpZR190RFZtU1dMSzhRN09MZndfbUJuZFdwX1haU19tUUk4UVFSYngxaEFINjd6ZzhReWdLeVlrZWhhX2FYWUVJODV1ZVhjQkNpWG8?oc=5",
+     "source": "www.thairath.co.th",
+     "source_url": "https://www.thairath.co.th",
+     "published": "2026-12-12T10:47:59+00:00",
+     "lang": "th"
+    },
+    {
+     "title": "Gold Rate Today in Bangalore, 12 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
+     "source": "Kotak Neo",
+     "source_url": "https://www.kotakneo.com",
+     "published": "2026-12-12T10:46:22+00:00",
      "lang": "en"
     },
     {
@@ -674,27 +682,27 @@
      "source_url": "https://www.intergold.co.th",
      "published": "2026-12-12T05:05:35+00:00",
      "lang": "th"
-    },
-    {
-     "title": "ราคาทองคำกำลังปรับตัวสูงขึ้นอีกครั้ง โดยมีการคาดการณ์ว่าอาจเพิ่มขึ้นได้ถึง 10-20%",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVZiQUVKS2N3c1laTGwwLW1RTEZlN2RKeVhKWWhwb2ZrSzhIVXpCRnFzZnZ5X29VQUQ0eFBlSzg5WllzN2kxRFlUMlVHYVpleTR5V0pqdEQtVmo1UmxZbmhLQ2hzVXEyTDV2SklTMGZJbV9aU1R1dEdzNnFSTjd1WWpfd0ZMRkV1MzNER3hieHc?oc=5",
-     "source": "Vietnam.vn",
-     "source_url": "https://www.vietnam.vn",
-     "published": "2026-12-12T04:57:16+00:00",
-     "lang": "th"
     }
    ]
   },
   "real_yield": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Bitcoin Shows Little Weekly Link to 10-Year Treasury Yield",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKSmtVMmFZUl82VUJXbkh3aXVlZ0gwNFNiM0t2V3Rkcm0tRFc0bloyNEVRRDhTRU52T2tjM2RqblNDWWVLWlRGM2JqaTJSQ0NsNU9IZlNYdHdjZw?oc=5",
-     "source": "www.tokenpost.com",
-     "source_url": "https://www.tokenpost.com",
-     "published": "2026-12-12T05:28:53+00:00",
+     "title": "Real Betis v Racing Santander Prediction: Goals expected as 5/2 Canales returns",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEJnU0xBT1pRczVlb2hhMUNkeFE3U2xJNTVhUEJvekFtT2M5S3BPRy1iWW5GenRLOGdObFZuNDRIRVBVS1I3QVd4S1NRUC1lb1EtaFd1WldlSnBpdTdWb2xmcm9EY1hvYVFBbTF2a094cTRCdEdoMUFYS295M0lXRWJyaTZVcnZSbDVNcGI5alU5S21IUm5mNVhVbTBCVVo0OWc1VlNfRFFjZW5wYnVXVHlIdHM?oc=5",
+     "source": "news.bet365.com",
+     "source_url": "https://news.bet365.com",
+     "published": "2026-12-12T11:53:40+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Rodrigo Returns to Training with Real Madrid After Nine Months",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb1QzUzBtc2RrcUFTRThkTDJQaW4xcEJqS2NrcU50X0cyTjNFZ1dhd3FWOWJfa1l5VUhJZVh2cnhKbWY4eW1PaTlJaC1FRExlQ1lGSEZTTDNZZFhBN1BjeEt4M2pXTHpzOWl6ZkZ0WnNWcmJFMlYxY2R3T2pOSTVlbmJabmx3cTNkeHBwS21xYWM1cDhDX2c?oc=5",
+     "source": "Telecom Asia Sport",
+     "source_url": "https://www.telecomasia.net",
+     "published": "2026-12-12T07:12:33+00:00",
      "lang": "en"
     },
     {
@@ -704,14 +712,6 @@
      "source_url": "https://www.vietnam.vn",
      "published": "2026-12-12T04:57:16+00:00",
      "lang": "th"
-    },
-    {
-     "title": "Treasury Rates Today: December 11, 2026",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-     "source": "Forbes",
-     "source_url": "https://www.forbes.com",
-     "published": "2026-12-12T03:06:09+00:00",
-     "lang": "en"
     },
     {
      "title": "ในช่วงเย็นของวันที่ 11 ธันวาคม ราคาทองคำและเงินปรับตัวสูงขึ้นอีกครั้ง",
@@ -725,23 +725,31 @@
   },
   "cb_gold": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "Year-Ender 2026: Which countries bought the most gold this year?",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMEpudEhLWmV2a05kbTM0STAxNXBCNVpyT0RRVXhVUmRmWnNTakVha3N5bThYUlY3UnNlMy11X2R4Q3FtT1JLYlpFNFdPemxmNVY0SE9Lc19Hbjh5ZlpKZ2JWQ3otZTVWLTZMUVhwYjBBcXVqeDlaN240Z2w5T1k3Q3lSWFcyb0E5aFFmRUN1c1F6S0J3Zm1ZdE8zZVZrOWpVNUtCMm5uWnczVDBNQmllMUR2RUh0Q1lrRVJ1R0NKeDVRNUF4VzYycjFHdER6Zw?oc=5",
-     "source": "Upstox",
-     "source_url": "https://upstox.com",
-     "published": "2026-12-12T04:22:15+00:00",
+     "title": "China Boosts Gold Reserves: The Growing Role of Central Banks",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczlTZHNkSWZORVZPelpYS19OYmVyejBoQTMybHBQTFBJek9ydXM2NHlKbEZzTmNqajE3ZTZBTEY3b0taS0tLaDJ1UVNVcE5NYXhuYWJXSEVkcVM0UnFhRlNVNU1rLV90UzBjNmNHWVBCYjdSSDZKY1o0V01mQTRnY2RKNjJSNVZZTjhRM1BlUXdLX21QVURsWFFOODNTaGhyb1NUMDg2SjhjLWRjcUVN?oc=5",
+     "source": "FX News Group",
+     "source_url": "https://fxnewsgroup.com",
+     "published": "2026-12-12T10:15:02+00:00",
      "lang": "en"
     },
     {
-     "title": "Union Budget 2026: 10 key tax reliefs announced for taxpayers, from lower TCS to extended ITR deadlines",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXFZR1A4ZWpNUWRES3VscnF2UjhrWVBCM2VPRTJEZ3Y1M2VDX1dEY0xuUkFIamstM2dHNnd3WjNQY1dHekc4bWp1RDZ4dWhoNzRjM3JxX2VCNy1yWlQzUV83Y2Q1VjJVdEk5LUNDbWZ4UHdNcVZRT3dqdFdnRDJfVk8tUzhuWGMxZF80dXE4b2t0RVZPclNicmRHVWlEM1NJamZ6cjIyZHZTMnpGWW5OaU84TVZHTUw1RXROdUtqZmJCVmxSOE1iNmp1T205Zw?oc=5",
-     "source": "Upstox",
-     "source_url": "https://upstox.com",
-     "published": "2026-12-12T04:04:34+00:00",
+     "title": "Texas buys nearly $500 million in gold bars with its rainy day fund",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXBpZ0lLZ2x5S01GLUd0S0hFdjZIX1hPWTdjTWlBcUpydTJBSzAwYXh4ZW5VX3RyV2hJelFpS1o2dXViLU1kMTFDVHdvamtmSmpkVzQ5R0pTNEhSb2Y5aFp1amNVcENBRlZJa0RIdnhFamQ1SjExTmtka3RBV3BORmFRMUlPZTdsRTRzS2hsakhXTXVRbm1lX3dR?oc=5",
+     "source": "Startup Fortune",
+     "source_url": "https://startupfortune.com",
+     "published": "2026-12-12T10:07:23+00:00",
      "lang": "en"
+    },
+    {
+     "title": "ราคาทองคำกำลังปรับตัวสูงขึ้นอีกครั้ง โดยมีการคาดการณ์ว่าอาจเพิ่มขึ้นได้ถึง 10-20%",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVZiQUVKS2N3c1laTGwwLW1RTEZlN2RKeVhKWWhwb2ZrSzhIVXpCRnFzZnZ5X29VQUQ0eFBlSzg5WllzN2kxRFlUMlVHYVpleTR5V0pqdEQtVmo1UmxZbmhLQ2hzVXEyTDV2SklTMGZJbV9aU1R1dEdzNnFSTjd1WWpfd0ZMRkV1MzNER3hieHc?oc=5",
+     "source": "Vietnam.vn",
+     "source_url": "https://www.vietnam.vn",
+     "published": "2026-12-12T04:57:16+00:00",
+     "lang": "th"
     },
     {
      "title": "ราคาทองวันนี้ (12 ธ.ค.) ฟื้น! เปิดตลาดบวก 250 บาท จับตาดอลลาร์อ่อน-บอนด์ยีลด์ร่วง | การเงินธนาคาร",
@@ -750,21 +758,29 @@
      "source_url": "https://today.line.me",
      "published": "2026-12-12T03:40:21+00:00",
      "lang": "th"
-    },
-    {
-     "title": "ราคาทองคำวันนี้ 12 ธันวาคม 2569: ปรับตัวสูงขึ้นอีกครั้ง สูงกว่าราคาทองคำโลกกว่า 17 ล้านเหรียญสหรัฐ",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd011WVhHbXRVYTFVdmM2Y0dfYXVBRUVEOXFPQ2F3b2U4THBfV2pTcXcycGw5TkFOS2hia3RPYkdEYy1vOGR1R1BTc0ZDN2M4X0xzWjNvLWROc3lYNm5rM05FMkU0djVaZUhNOFI2ZlNIbTYxYzVXZDJRTlpxY2RpN1YtV1I2akluOFFHS3JFUDBDajYxS29xbExBeUhTNkFINHEtNnlGS19ZZw?oc=5",
-     "source": "Vietnam.vn",
-     "source_url": "https://www.vietnam.vn",
-     "published": "2026-12-12T02:49:08+00:00",
-     "lang": "th"
     }
    ]
   },
   "geopolitics": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "Oil Prices Plunge More Than 5% As Supply Glut Fears And Geopolitical Developments Weigh On Markets",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkpSc25mbFNaSHZ1eWZhb1FzdlR5dXI4cVB1Zm5FWFltUEREaFJON19IRV80MGtrTnJrUHM2X29vZmZQYUJjN2I1aGsxemJoYTlIRU5QN1pnd0N2UVBQSEZMTnZ5amZfaHZXSzJpblNWVURBODdtQkwzcW1WUnVDRXpkaVhIem0zd3hrN0loSUoyUURaRzQ3N1ItOGNjcXZ4SW5ObUdhdmZxalR2bklFX3BrNzZ3dF9FeGtF?oc=5",
+     "source": "Arise News",
+     "source_url": "https://www.arise.tv",
+     "published": "2026-12-12T09:13:50+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "Wood Mackenzie: อุตสาหกรรมน้ำมันและก๊าซทั่วโลกทำกำไรได้ 1 ล้านล้านดอลลาร์จากสงครามในอิหร่าน",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFFeE4taUh4S0c5aWkxenktMms2LUp5WHNfc18wWjgwZXNPMHRHOXBWZ0dWT05IaG56UlRpVl9Cd1YxU3pUMFNPNkZBVE9XMWVMNkp6TEgwU0ttbmpNVUx3NnZ6MUhsa0UxOGFRREdQdW44aGpzNy1KMjFVQTJJWVFYWDBfLWlJbENqby1nRTgzVS1RUVk2LVYxRjdvVXZBQk95UTd3?oc=5",
+     "source": "Vietnam.vn",
+     "source_url": "https://www.vietnam.vn",
+     "published": "2026-12-12T07:04:00+00:00",
+     "lang": "th"
+    },
     {
      "title": "หุ้นพลังงานไทยฝ่าความผันผวนโลก จับจังหวะลงทุนรับวัฏจักรใหม่ | การเงินธนาคาร",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UOHktX0wzSlp3OUlCYTBKeGF3b3ZpcllXclpTb2N6bUViWWZsSWduT0ZfRl80WnY1cUs4TVZMQWNpekRhUlJ5NXVQZ295NlNLWU5JYW43VHM1NU5XSEk5RXdlY0NaZVZvWXNkdnZ2M2U5NkNRRVRVVFNnNVlEQQ?oc=5",
@@ -780,28 +796,12 @@
      "source_url": "https://www.vietnam.vn",
      "published": "2026-12-12T04:25:17+00:00",
      "lang": "th"
-    },
-    {
-     "title": "Gold, silver prices on December 12: Check latest rates in Delhi, Mumbai, Kolkata, other cities",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSTBaMkFmRWN4SFJmQjJfa0NLNlg3YUVxTEtMYmxYcmRKNnZaTmd4TkRaLV96Q3BqZ3hJNkg5NGV4TWJKVkNELTFWOG00cXdEc0ZKNVR4clhMZDVHbklVUlVEekNBVVpBRW9VVkJiTUZOQ2Y1ZGZWMFZCSFlfd2NtYXBpOVhMcUpXMi1hLURhWHQzbWNpdERkQTVzMmNHVWthNVVUNTlHaWFlbmpvZ3ljOERpLWUyV2EtaFQ2NnVzYWNvZEN4SUNzcHN5S2xaY3RLMlhSWG4yd3dfWERBLTJwZmR2cmZubFd0X29PMHRPUVXSAfYBQVVfeXFMUGIwYWVyQWE4V2dZdVNtNkNOSVlwclZabG5HbjR1MjlKTWwxT050ZUt1ai1QQzlmUTBSVzd5M0lwZmx3b0l4dEd0NWl6LWd2anhGMFBBWFYzLURqRWxOT2wtZmZvUG1ybGh2aDY5R08tMDJCUkVtZ0lvOEZuekE5UUtibkE4dmtQS3p3SlB1SzMycW1ENzJmOURRUXdzVm5PX21MNGZ4bWpMRXJ1Wko5ZFNaWmMtV1NkSnNlUnVHTkw2clJRM1BTaFpvTUhjRTRmU2lidXl1NXpSSVhNRmozY29qZExfNVlpYlltMWxsSmdqZzcwejVB?oc=5",
-     "source": "Business Today",
-     "source_url": "https://www.businesstoday.in",
-     "published": "2026-12-12T04:05:32+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "สศก.กางแผน 5 ปี ดันเกษตรมูลค่าสูง ลดก๊าซเรือนกระจก 4.1 ล้านตัน",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vRlJzeXh6Vk9QY3ZZSkxfTkEtaUo1YXBIR1l5VzZraV9DZEhjYXMtN3RiMVdxeTVMbHBqZGs5YWxKQXJoaGl2NDVkNWg2d0VnWm5reU9RRVl0aGcwdFJBekRTbUpObkRPVm14VVJB?oc=5",
-     "source": "thansettakij",
-     "source_url": "https://www.thansettakij.com",
-     "published": "2026-12-12T04:00:00+00:00",
-     "lang": "th"
     }
    ]
   },
   "inflation": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
      "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes",
@@ -839,7 +839,7 @@
   },
   "gold_etf": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
      "title": "Digital Asset Hacking Risks Mount, Physical Gold Holdings in London Vaults Hit 10-Year High",
@@ -877,7 +877,7 @@
   },
   "treasury_supply": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
      "title": "India bonds ride Treasury rally before new 10-year sale",
@@ -915,14 +915,22 @@
   },
   "qt": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHpocEFyVGdKZ25SRktmUjlsSWI0UzlfMXZ3WUlNakFVcUJnMUhtOG1nME5qVVcxM3FzbTlNS1hoaXYtTUFJT1doc1RfcTNwODJuRDlxTjZzaU5RSkx3QWQ4SUswTWdraml6TWFFQXB2MF8zMkVHSFBaYzM4MW1UXw?oc=5",
+     "source": "CryptoSlate",
+     "source_url": "https://cryptoslate.com",
+     "published": "2026-12-12T11:30:40+00:00",
+     "lang": "en"
+    },
     {
      "title": "The End of the Speculative Era: Is Investing Entering a New Regime? | The Weekly Wrap｜The Real Eisman Playbook",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OdGpmTzNmblFrYksxcGRqUnZzeS1zSmNIQTlnZFdVYVppYzlLbjBlbUlEamZMZHJ6MFZZdE9vUEF6VjdTNEFPUHBvY05pSkdBZTBKLXIxQnp1MzZYZkhv?oc=5",
      "source": "finance.biggo.com",
      "source_url": "https://finance.biggo.com",
-     "published": "2026-12-12T00:01:56+00:00",
+     "published": "2026-12-12T04:21:03+00:00",
      "lang": "en"
     },
     {
@@ -940,35 +948,27 @@
      "source_url": "https://siamblockchain.com",
      "published": "2026-12-11T21:13:19+00:00",
      "lang": "th"
-    },
-    {
-     "title": "Beyond the CPI: The Complete Inflation Story -- November 2026",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHFhbVN0QlplQXpNdmhZYzktOC1QYjRPSmdORi16UjB1VVRVTFhwTnNxcktjT1Z5WGFleXZJS1pEV0VRY3ZWSnJkYzFrVzZib2pGMkdaVk1TelhMS3l2bExEZ05tTzZWYjVuZ2VEOElMZzh2Rms3R3RRRC1pWkZnb2tZN0w?oc=5",
-     "source": "GoldSeek",
-     "source_url": "https://goldseek.com",
-     "published": "2026-12-11T13:33:41+00:00",
-     "lang": "en"
     }
    ]
   },
   "other_cb": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "EUR/USD forecast: oil slide offers the euro relief | FOREX Friday",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmhwVGxhdkRWeHgyaWhkY0E4WlFJMklkQ3ZldDlZX1NLVERsdmRiTUVPTi04UFJUZHJYXzNKSThJV0czdjFRU1RvYlpNcWhiNEUySnpodUVUVE5pS2JwSjdiU0gyRm5xeGlGRkV3ZDNzREtaQlJLZkNsdnRfV0JqSm1IOEpOVlNpa0JfWTRBaGFUbU9iZG16N1NKbVhYTUdpX2NGaFBqbE8yem4zclE?oc=5",
-     "source": "FOREX.com",
-     "source_url": "https://www.forex.com",
-     "published": "2026-12-11T17:15:30+00:00",
+     "title": "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWJJeFM5VnpqQjBjU19QWnNoWEkwd09RNXlfWFBGbnVtd3dOMFBLUWNEM2oxdmUxVFlIRTgyQlRvUDVpVXFMQjVvaUpFNTQyZHJNNHFjLTQwbF9JUW53N19yWkVmMnlLMHdxWWU2ZURTdktDMmRWZ0YzUjBLaHJkOEVKckVWODRBb3QzTm91SlVNVW9SMUhINQ?oc=5",
+     "source": "IndexBox",
+     "source_url": "https://www.indexbox.io",
+     "published": "2026-12-12T10:10:28+00:00",
      "lang": "en"
     },
     {
-     "title": "Market Outlook: Rate decision looming for BoE, ECB and BoJ",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0xLYVNsekNTYVhTQ2pucTdGTGgzOHRHMlU4azk2amJIUjJ6WE9ydFFwa2VncGNPVTh4WUc4OTN4QWRTR2dlUFpXZzRqWGlKR053cmsyakFtSWZJcm5ValdKTThJUS1NQ1ZZREFOSDBMelAxQkF2ZlBaeXdTak00ZU4xeUZXTloxSXRvckEyYk9CUW9iVThhZFdCS3RucTV6Qzd5T0xHLTJPWGJTZjN3dG1R?oc=5",
-     "source": "The Armchair Trader",
-     "source_url": "https://www.thearmchairtrader.com",
-     "published": "2026-12-11T17:01:07+00:00",
+     "title": "Global markets turn focus to ECB, BoE and BoJ decisions after Fed",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01RHdXLU5Ub3R2azlBbXVOQkZRb3FVVWlod005TXRPWFR3OVZZNUMtTVViN1Y4UDRTWUZDRHg5QkZzNkd5cE5SMEVHRTJOZEFMVTZyV0dNd0kxZ1NyUGxNS25Yd0V2UjVTaXlOWlNqQXJqMGV5SEE?oc=5",
+     "source": "BigGo Finance",
+     "source_url": "https://finance.biggo.com",
+     "published": "2026-12-12T09:35:00+00:00",
      "lang": "en"
     },
     {
@@ -991,8 +991,16 @@
   },
   "us_debt": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "Why Is the Rupiah Weakening Near Its All-Time Low? Here Are the Causes",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGdVdZOFZyYzNUTDlOX3lkdEV6Y1JadlRGUmpITWRhMmdXcTFCaVR2c05sOXlKcEp6LURNdVRnRmV6Wk9obFhBeFlocVVMWkE2WFp0RzU5QzRyVzdGN0swRVAwdm1oRmtRbFRSTUJQaWJka0RtdmtR?oc=5",
+     "source": "Aktualita.co",
+     "source_url": "https://aktualita.co",
+     "published": "2026-12-12T08:23:16+00:00",
+     "lang": "en"
+    },
     {
      "title": "US Public Debt Hits $40.8 Trillion: Daily Rise of $17.7 Billion - News and Statistics",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQREp1QmozOHQtQjlLMFpWYTJZY0R5VGtZYXRBeGllR1oxUVZJQWd2emtRR2M3RlM2Zld3TVh6TG1vT0NMWU9zN1VvWDhrTjNMQ25DQl80UGNEejVkT3hBMl9TNVVVaFhoaHgxaVJ6QTNmTm9GLURXZDlnY2d5dFhudy1nbzdyZFdidzNzOGtKejhNbHNLTHdqeTFXOHVqRkE?oc=5",
@@ -1010,14 +1018,6 @@
      "lang": "en"
     },
     {
-     "title": "Gohar Ejaz urges joint effort to solve economic woes",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0JrSUVfM0p3Q0FaVEtYaWZUVlMtVUpJbHhtbFJXTkllbzFkb3hSa09NRUt3WXdiTmVTdlFqNEJ6Y2pHMVpyQXZfVDE5bmZPVjlEZUN3U1YwNWhLOHNWN3FtY3hQRmRYdnJ2ZzFxRHpOUzZOMmpMcFlBcVF1S1padldIVGo3YVVDdEJOWkhkVFE?oc=5",
-     "source": "Daily Times",
-     "source_url": "https://dailytimes.com.pk",
-     "published": "2026-12-11T11:29:46+00:00",
-     "lang": "en"
-    },
-    {
      "title": "โลกแบกหนี้ทุบสถิติ ส่อง “ไทย” หลังชนเพดานหนี้ แต่เกราะการเงินยังแกร่งจริงไหม?",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yT3lpMDlMR2h3ZElvVlFocjIxbmlZVWsxWlRUVlVPbWQ3WWRWRGN0N2t4N0FuWW9icVpibjg3Y0kzZjJoX25LVGFhY1h3NHhQNktz?oc=5",
      "source": "เดลินิวส์",
@@ -1029,22 +1029,22 @@
   },
   "opec": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "Experts urge tighter AML-CFT measures against digital financial crimes",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDFJX2txZGR6YWRrLWRwaXZVV3dyTkdjbmVjYjVoajk1ZXdVSDA2bHZmUnd3X1V3cmhhRXd0bU1pNWN3SmtsaUxneF9GYllvVlBlVTV1NGxMT3N4YW56bUtCLXUtN0pHcEhoQlpUVVl0S0tWQ0dmTWtPOWJLTzQzQWpUdVdUMVJhekRiUEM1YkJtakI5Vld1Z0dVNURXSWxpdFpNZg?oc=5",
+     "source": "The Daily Tribunal",
+     "source_url": "https://www.dailytribunal24.com",
+     "published": "2026-12-12T10:04:37+00:00",
+     "lang": "en"
+    },
     {
      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
      "source": "EnergyNow.com",
      "source_url": "https://energynow.com",
-     "published": "2026-12-11T22:53:53+00:00",
-     "lang": "en"
-    },
-    {
-     "title": "Nigeria Seeks Higher OPEC Oil Quota as OPEC+ Talks Stall on 2027 Framework",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGEwVEh3QUFINWNSWDJJdXprNEtmd3I2dU5NMTQtbUxoZFQweWxJRTNOVFBySVJzUVZnQjZnbXNBMFVoQ21CVU14YzUtb1VPaHAxdTFIMGlDWDVibkg4aVNaLVFWOEVfeTY2TDhyUHlCTk1pX0o1YUlucFdsQW9BNmhPRTJyQWhsSmo1em9ka3VzUE8xSHFrUXZ4c1hKSk0?oc=5",
-     "source": "Head Topics",
-     "source_url": "https://ng.headtopics.com",
-     "published": "2026-12-11T22:23:00+00:00",
+     "published": "2026-12-11T23:13:28+00:00",
      "lang": "en"
     },
     {
@@ -1067,30 +1067,30 @@
   },
   "oil_war": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
      "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
      "source": "The New York Times",
      "source_url": "https://www.nytimes.com",
-     "published": "2026-12-12T05:33:54+00:00",
+     "published": "2026-12-12T11:34:24+00:00",
      "lang": "en"
     },
     {
-     "title": "EU's Kallas Says New Israeli Government Has Opportunity to Reshape Middle East Dynamics",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajBKcFVoYTd6OURZYk9DdXMycDdDU051eHY4UHh4el9EZUNKQlhWT3VNczZvbVEzYUlCTTBJMEFlNFUwNHBiaVMzVUZSZ2hLOXlNYjdDTmlCcXh4cmJnTUhCVllnMWNUNGgyQl96ZVVyUGdSQjZhVmdnZG9YSTYzUkR4cWswS2NVYlE?oc=5",
-     "source": "Wisevoter",
-     "source_url": "https://wisevoter.com",
-     "published": "2026-12-12T01:37:00+00:00",
+     "title": "Russian LNG ban cuts Europe’s long-term supply by 35% as storage runs low",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0FfTHZ3SEpYbGh4OUppbDR2WmFwYmlnRmRUYmdvNUYycFN5c0llSTlzTHhqeDNYanE1dzM2dE9WaU5saGxfbldBZFlYbW1vUFl1cFVxdmI4bXpjcERYUHVuT2wzYXhDX182U1NTcWV2cFFMZVl5eXNYM29LMjZRRGQzMlc1Y0pQNzFUREhwX1Y3dnAweFpxSTRCcEpCUkZoY2c?oc=5",
+     "source": "IntelliNews",
+     "source_url": "https://www.intellinews.com",
+     "published": "2026-12-12T10:33:19+00:00",
      "lang": "en"
     },
     {
-     "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
-     "source": "EnergyNow.com",
-     "source_url": "https://energynow.com",
-     "published": "2026-12-11T21:56:29+00:00",
+     "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts Miami summit",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2tvQnI2SEtBNEo2SlMtT2xSaERLZ2RaWkctakVPSXBqc1lCTVgwZTlkUEZzTTh6UDZGU3o2UHRDeTN5OUF3VnROb1VrQmladjFaNzhUZ3lnbFFkVjltc3FtT1FnOUdwdEw4MWQ3TGxQaFVvLXpZMExTNHFxVmVHUlpHSmx2aVNMMnlmNjhRblVuaFVLa2J3Tmw2MXJBYWpEZm0zZEgtNTJRc240WW5Uanlaa0NLNTd2WUNMa0pJZFZfaWw3S1Iw0gHHAUFVX3lxTFByX1o0aHdKSGtEMndqdEFEVEVTVUhOb1VBN3RLbU50WXdITHMycHFDdHNpRHNXM2FSRHVLZjcwT0VqTHNFU3dVU3lWYUN4VUJTdzBuYjJiQzdETjB3dFZKNFFVLTRvZDVyVmRqdDBSZzBwMkZUZ3NlZVpBS3RBUWFjeHViTDRLWnFsMEpnbXdaQmtTZlMxUXJmUnpsNnpNZkg5Nlo3ZExKVlFrUlE1ZWZfYTU1WWFydmJTbDJRT0R5NXdVTVBYRk0?oc=5",
+     "source": "South China Morning Post",
+     "source_url": "https://www.scmp.com",
+     "published": "2026-12-12T10:00:09+00:00",
      "lang": "en"
     },
     {
@@ -1105,22 +1105,22 @@
   },
   "oil_stocks": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
     {
-     "title": "US Commercial Crude Stocks Fall to Lowest Since 2018 on Higher Exports, Refinery Processing, EIA Says",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2tvbWFHeFJtczBRS3dQSzAzLWl5bFVhQU5MNC0zYjJ3VElYOVhrNGJYbkZObVFBQTlNUUdLZktCUExiUVpteFNTM20wUFp5c3gzMzBIbHJ2M0ZFX2dXdkRFMHhRcEJwZHIyRWU4QlRjYnU0YzVNcElfaEpvUTdBLVlfNVVtYUlwTm90QjJINDdSVm9tRzFzTnphN0g1R1NsUjJpREpaOFQxQ2FiNTQxc0s2bzR2UG1KejdmTjNkbnZhMzVDTEdCVEhB?oc=5",
+     "title": "US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUtNdFF5SVVvSHJ5clNhTTg2NGthUEM5UmNkYU95UENtUFdWTzRBUWJ3TDJ6ZE1Ibk55V3pGaU9nM2JoNVVaa2tmQ2RCb1haRnlRNUhqMkRHVkJPc2ZOcjJPV0pQbWROanNOWEtTYXJRbzJXTXh5c0FFdFFhZW1WaEJ2UEJxYzVCRm13YUFNMlZ2ZFQ4U1gxWVpJOE1IN3dRb1NmanJrMTA?oc=5",
      "source": "EnergyNow.com",
      "source_url": "https://energynow.com",
-     "published": "2026-12-11T22:58:04+00:00",
+     "published": "2026-12-11T23:20:55+00:00",
      "lang": "en"
     },
     {
-     "title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA1a0JOZkNidjVKMUdMeFhSZ2dCTFpYbzlER0pmZGRWZUtjMkEtLVVTOUZHSkFwbFQ3cUV5WDNsSldBVVdBdlVqYXpzWllJSTJqNmNVTlpsRVZsU3lOdlNFaE9ZcDVDUHdvdkpjSTl1OFZhTEpmT2hZUGg5cVZ3blpSUFRsODROR3p0TmlnM0habkI3dHZsRm82VVoxY2NOQ20xYjNLTDY?oc=5",
+     "title": "US Crude and Gasoline Inventories Rise, Distillate Stocks Fall – EIA",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXFFSnU0NWhLZW9aYlRzVVhoaVFRQjdsc0VuaFhfNmtNRWlQUi16UlRjNFBFN3ZwSm5WOE9SUkk2aVpCLW1jRGt5WG5tbmUwSFJTUDU4TUJheWJia1lJZW9UYkVkVkJtU3dyOWtjM3lmWGxuTk1pUDlKcnU0a0tUMkE2Wk50dV9LR3R5dEplcEhfM1dYTE0wZ05Xb3Z0Qkk?oc=5",
      "source": "EnergyNow.com",
      "source_url": "https://energynow.com",
-     "published": "2026-12-11T22:40:37+00:00",
+     "published": "2026-12-11T23:16:44+00:00",
      "lang": "en"
     },
     {
@@ -1143,8 +1143,24 @@
   },
   "china_oil": {
    "status": "ok",
-   "fetched_at": "2026-12-12T07:07:03.684021+00:00",
+   "fetched_at": "2026-12-12T11:59:58.123794+00:00",
    "items": [
+    {
+     "title": "china peak oil hits in 2025, sinopec reports shift",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRnhQTlZKUzZXVmYxaU9Lb3Z0WmpZMkpub2Z4NGE3VW1BaWdnMkhBMnpCbTNlWi10Um9feUxXbmo5SHNPbnRhSzU0NTYyRVd4dFdRMmVpWWt4ckN2dmotV21mYkFiZFh3ejk4Q3Y5ekpuel9DZzYtczhFbkN2WjA?oc=5",
+     "source": "NewzTodays",
+     "source_url": "https://newztodays.com",
+     "published": "2026-12-12T10:39:41+00:00",
+     "lang": "en"
+    },
+    {
+     "title": "ไทยขาดดุลจีนแตะ 8.6 หมื่นล้านเหรียญ “พาณิชย์” ชี้กว่า 80% นำเข้าปัจจัยผลิตอุตสาหกรรม",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BUmQzMXY3WDlNT3FIZXRZRDFXQU9ocDR1aXc3ejdCcjZjaVJpV3VsTjRTODltVGpsbVhDZ2o5N05qeTlWdVNHdHhIZVYwVW9IM3gyWnhR?oc=5",
+     "source": "LINE TODAY",
+     "source_url": "https://today.line.me",
+     "published": "2026-12-12T08:42:37+00:00",
+     "lang": "th"
+    },
     {
      "title": "เปิด ‘ไพ่เหนือกว่า’ ที่ไทยถืออยู่ ‘บีบเมียนมา’ แก้วิกฤติแม่น้ำกก",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBESEVBV1l6b1ZSUkc3THFEOWVfQjY4ZDgwNHpCS2FQY2hWb2pCM29ybGNTdDVxS0ZHQVVLajFSeHI2M0t6RUZsN2hZUnBzSGNDVHU4bFB5bHRoZ0JIalNnUWQ3TlY?oc=5",
@@ -1154,27 +1170,11 @@
      "lang": "th"
     },
     {
-     "title": "ตลาดหมูโลกปี’70 แข่งเดือด จีนลดนำเข้าเหลือ 8.2 แสนตัน สหรัฐ-บราซิลเร่งขยายส่งออก",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42X0JlMTFUVjB0T0VpZDdRSWk3eXRRZ0hVNWt5TjBIMmo0Y1dPQ0dpeFFud3QtTzU0RHpjMTJSMzVnanJFYTNSMUxOQkhxQTU0SFA1TjBYVDBsQ25T?oc=5",
-     "source": "ประชาชาติธุรกิจ",
-     "source_url": "https://www.prachachat.net",
-     "published": "2026-12-12T03:55:19+00:00",
-     "lang": "th"
-    },
-    {
      "title": "ราคาน้ำมันร่วงลง ราคาทองคำพุ่งสูงขึ้น แล้วทำไมเฟดจึงยังลังเลที่จะลดอัตราดอกเบี้ย?",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWZlM0xiM3hUb1FSQVZQWVhMRkE3WEJsS0pXM2ZwUTFXWVNSU2MzN20wdkowbjhYLW1lbWVsbWxUUGJjZjVfdzBEa2tqdXI4c3JzbDI2bDRrXzNSZjg4R184VEdDUG1MaERMOV9SdW8xOVdSSXcwY3FFY1lCSnZqWnFVQTUxRXJXekE?oc=5",
      "source": "Vietnam.vn",
      "source_url": "https://www.vietnam.vn",
      "published": "2026-12-12T03:17:16+00:00",
-     "lang": "th"
-    },
-    {
-     "title": "Tăng cường kiểm tra, giám sát rau quả nhập khẩu",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmS2tNX2lpc0tfdUtuQy1qSTNWeWlEZlIwcGJ5cVptSll1RGJ0Y3BwNFFUM2xnMkpFZFFXUU5ZbE1MUlRlY1BXZzAzeHNCS09jOFhVX0NCSGNXMmdvMkNtYlR4Q09KMlFiLU5PMTZYTmx2eWE1NEh6bTVjZko?oc=5",
-     "source": "Vietnam.vn",
-     "source_url": "https://www.vietnam.vn",
-     "published": "2026-12-12T03:15:41+00:00",
      "lang": "th"
     }
    ]
