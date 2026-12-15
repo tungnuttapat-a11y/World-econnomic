@@ -1,76 +1,76 @@
 {
- "generated_at": "2026-12-15T18:31:29+07:00",
+ "generated_at": "2026-12-15T23:16:15+07:00",
  "is_sample": false,
  "series": {
   "SPX": {
-   "last": 6984.5801,
-   "asof": "2026-12-14",
-   "chg1d": -1.15,
-   "chg5d": -3.29,
-   "chg30d": -7.63,
+   "last": 6959.0801,
+   "asof": "2026-12-15",
+   "chg1d": -0.37,
+   "chg5d": -4.11,
+   "chg30d": -7.97,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "IXIC": {
-   "last": 23308.75,
-   "asof": "2026-12-14",
-   "chg1d": -1.18,
-   "chg5d": -2.17,
-   "chg30d": -7.27,
+   "last": 23354.3613,
+   "asof": "2026-12-15",
+   "chg1d": 0.2,
+   "chg5d": -2.8,
+   "chg30d": -7.09,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "VIX": {
-   "last": 24.08,
+   "last": 25.43,
    "asof": "2026-12-15",
-   "chg1d": -2.15,
-   "chg5d": 10.31,
-   "chg30d": 24.77,
+   "chg1d": 3.33,
+   "chg5d": 16.49,
+   "chg30d": 31.76,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "GOLD": {
-   "last": 3719.2,
+   "last": 3718.5,
    "asof": "2026-12-15",
-   "chg1d": 0.8,
-   "chg5d": -2.05,
-   "chg30d": -4.3,
+   "chg1d": 0.78,
+   "chg5d": -2.07,
+   "chg30d": -4.32,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "DXY": {
-   "last": 105.975,
+   "last": 105.9,
    "asof": "2026-12-15",
-   "chg1d": 0.05,
-   "chg5d": 1.18,
-   "chg30d": 2.48,
+   "chg1d": -0.02,
+   "chg5d": 1.11,
+   "chg30d": 2.41,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "WTI": {
-   "last": 76.99,
+   "last": 76.23,
    "asof": "2026-12-15",
-   "chg1d": -0.68,
-   "chg5d": -6.44,
-   "chg30d": -13.06,
+   "chg1d": -1.66,
+   "chg5d": -7.36,
+   "chg30d": -13.92,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "BTC": {
-   "last": 45376.6602,
+   "last": 44862.6211,
    "asof": "2026-12-15",
-   "chg1d": -0.7,
-   "chg5d": -3.2,
-   "chg30d": -30.52,
+   "chg1d": -1.83,
+   "chg5d": -4.3,
+   "chg30d": -31.3,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "SET": {
    "last": 1441.49,
@@ -80,48 +80,48 @@
    "chg30d": null,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00",
+   "fetched_at": "2026-12-15T23:16:15+07:00",
    "note": "แหล่งข้อมูลให้มาแค่ 1 วัน ระบบกำลังเก็บประวัติสะสมเอง (% 5 วัน/30 วัน และกราฟจะครบเมื่อเก็บได้พอ)"
   },
   "USDTHB": {
-   "last": 33.97,
+   "last": 33.93,
    "asof": "2026-12-15",
-   "chg1d": 0.16,
-   "chg5d": 0.35,
-   "chg30d": 0.35,
+   "chg1d": 0.04,
+   "chg5d": 0.24,
+   "chg30d": 0.24,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "MOVE": {
-   "last": 92.36,
-   "asof": "2026-12-14",
-   "chg1d": 5.45,
-   "chg5d": -2.01,
-   "chg30d": -6.51,
+   "last": 92.1636,
+   "asof": "2026-12-15",
+   "chg1d": -0.21,
+   "chg5d": -1.44,
+   "chg30d": -6.71,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "VIX3M": {
-   "last": 25.06,
-   "asof": "2026-12-14",
-   "chg1d": 3.47,
-   "chg5d": 5.29,
-   "chg30d": 21.53,
+   "last": 25.74,
+   "asof": "2026-12-15",
+   "chg1d": 2.71,
+   "chg5d": 12.8,
+   "chg30d": 24.83,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "COPPER": {
-   "last": 5.296,
+   "last": 5.313,
    "asof": "2026-12-15",
-   "chg1d": 1.17,
-   "chg5d": -3.75,
-   "chg30d": -12.89,
+   "chg1d": 1.49,
+   "chg5d": -3.44,
+   "chg30d": -12.61,
    "status": "ok",
    "source": "Yahoo Finance",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "US2Y": {
    "last": 4.74,
@@ -131,17 +131,17 @@
    "chg30d": 0.01,
    "status": "ok",
    "source": "FRED DGS2",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "US10Y": {
-   "last": 4.859,
-   "asof": "2026-12-14",
-   "chg1d": -0.024,
-   "chg5d": -0.145,
-   "chg30d": -0.295,
+   "last": 4.863,
+   "asof": "2026-12-15",
+   "chg1d": 0.004,
+   "chg5d": -0.141,
+   "chg30d": -0.291,
    "status": "ok",
    "source": "Yahoo Finance ^TNX",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "US30Y": {
    "last": 5.26,
@@ -151,7 +151,7 @@
    "chg30d": -0.09,
    "status": "ok",
    "source": "FRED DGS30",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "REAL10Y": {
    "last": 2.79,
@@ -161,7 +161,7 @@
    "chg30d": 0.01,
    "status": "ok",
    "source": "FRED DFII10",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "HY": {
    "last": 3.8,
@@ -171,7 +171,7 @@
    "chg30d": 0.5,
    "status": "ok",
    "source": "FRED BAMLH0A0HYM2",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "BEI10": {
    "last": 2.08,
@@ -181,7 +181,7 @@
    "chg30d": -0.16,
    "status": "ok",
    "source": "FRED T10YIE",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "CURVE": {
    "last": 0.14,
@@ -191,7 +191,7 @@
    "chg30d": -0.13,
    "status": "ok",
    "source": "FRED T10Y2Y",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "STRESS": {
    "last": -0.4519,
@@ -201,7 +201,7 @@
    "chg30d": 0.069,
    "status": "ok",
    "source": "FRED STLFSI4",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "NFCI": {
    "last": -0.422,
@@ -211,7 +211,7 @@
    "chg30d": 0.028,
    "status": "ok",
    "source": "FRED NFCI",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   },
   "MMF": {
    "last": 3037.6,
@@ -221,7 +221,7 @@
    "chg30d": -0.19,
    "status": "ok",
    "source": "FRED WRMFNS",
-   "fetched_at": "2026-12-15T18:31:29+07:00"
+   "fetched_at": "2026-12-15T23:16:15+07:00"
   }
  }
 }
