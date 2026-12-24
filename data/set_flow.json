@@ -1,18 +1,28 @@
 {
- "trade_date": "2026-12-22",
- "foreign": 114.81,
+ "trade_date": "2026-12-21",
+ "foreign": 1260.54,
  "institution": null,
  "proprietary": null,
  "retail": null,
- "confirmed": false,
+ "confirmed": true,
  "sources": [
   {
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 114.81 ลบ.(SET+MAI)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXSVhObWZnTjdudzJvRFBGOUxKaXdVbzdSVlJhMDJsczhZSnZWbWpwb0ItMlZSM3p2dnA1U3lZZHhudFdqQklycmdjWU9oWHlf?oc=5",
+   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 1,260.54 ลบ.(SET)",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WellZSlY0T2FIMWMyTkQ5QWgxRE9RV2lyWmZVZ2xtMTczUFZNejUzS2t2cTRpaWUzS19xNjFXNFhDRU1wZHJsdGhn?oc=5",
+   "source": "RYT9"
+  },
+  {
+   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 1,261.06 ลบ.(SET+MAI)",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9neEFFX0MteGsyejBfYUdEV21XS3Vfang1b3YwTEtTZjk1X3JIcG0xSVNGN19lWWFMT1hrdkhRdW9xZXBlNWRPcG9n?oc=5",
+   "source": "RYT9"
+  },
+  {
+   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 1,261.06 ลบ.(SET+MAI)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tbHhIUXR1Y2pJVGV6NVBDZmZwaHpkN2NRQ0t0VjVpZVIwOEo0bl9jV3FKQ1pHWE9PNGRycXowd1dWbDBBQXAxZER3Umg1M2wt?oc=5",
    "source": "สำนักข่าวอินโฟเควสท์"
   }
  ],
  "status": "ok",
- "fetched_at": "2026-12-24T07:29:11+07:00",
+ "fetched_at": "2026-12-24T09:56:57+07:00",
  "method": "พาดหัวข่าว"
 }
