@@ -1,28 +1,18 @@
 {
- "trade_date": "2026-12-24",
- "foreign": 1047.02,
+ "trade_date": "2026-12-25",
+ "foreign": -1655.14,
  "institution": null,
  "proprietary": null,
  "retail": null,
- "confirmed": true,
+ "confirmed": false,
  "sources": [
   {
-   "title": "ต่างชาติซื้อสุทธิ 1,047.02 ลบ. สถาบัน-พอร์ตโบรกร่วมช้อน สวนทางรายย่อยขายทำกำไร",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5dnNmbThkMlFBeVZwbnZpM1lETnpuUEhybjVYbU5YY253bVJHTGZxUWpreThZbWlrbm5Qc25SUTFtdk0xLVhoVWZpNWxRT19VX044?oc=5",
-   "source": "Thunhoon"
-  },
-  {
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 1,043.47 ลบ.(SET+MAI)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54d0EyQXp0NDd6MzhOQ2lWYlBldklnV0NVYTkzNHg4dklKSWlPYmhIZGpWMjNQdWNrM29vbU5XQVBSdHQwT2FScngybWtIZ19K?oc=5",
+   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 1,655.14 ลบ.(SET+MAI)",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zMEptZHBWWFJLMXhJb05ZTDZhSzlqUXhldjIwQjh0dEdkdDVJVC1najVDYVJyMHoyUVJKZUJ0ZkVUbF9VWUYyclRScDJXeVRq?oc=5",
    "source": "สำนักข่าวอินโฟเควสท์"
-  },
-  {
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 1,043.47 ลบ.(SET+MAI)",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jM1pXLXg0RThrYUZ3cVdJNE1ETUpHYld1UFhCX09ySUwtYnVSd2tIblFUMUJEbElSZGw3Sl9TVVJZajBJcXptQzBB?oc=5",
-   "source": "RYT9"
   }
  ],
  "status": "ok",
- "fetched_at": "2026-12-25T16:15:11+07:00",
+ "fetched_at": "2026-12-26T00:25:09+07:00",
  "method": "พาดหัวข่าว"
 }
