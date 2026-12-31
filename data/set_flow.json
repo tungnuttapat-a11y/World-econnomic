@@ -1,16 +1,11 @@
 {
  "trade_date": "2026-12-30",
- "foreign": -1315.15,
+ "foreign": -1322.83,
  "institution": null,
  "proprietary": null,
  "retail": null,
- "confirmed": true,
+ "confirmed": false,
  "sources": [
-  {
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 1,315.15 ลบ.(SET)",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11bWhQOGdOMl85WXA3LXctQjlPZmNsaUs5RUhXZFRIZGRjR1c4RU1rMENlV0VWUjRQbmU1ODZaN25RRnF1NWxhaVgtNlJXcUNl?oc=5",
-   "source": "สำนักข่าวอินโฟเควสท์"
-  },
   {
    "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 1,322.83 ลบ.(SET+MAI)",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ybUNiYm1VcS04Mm04ZE9ZOUlESUJYc3hGLWlmMTVSeTZ5VUlsN3llUnMtOExxYUFwb3hzV2hXRnhhdkpRZDM4dXhR?oc=5",
@@ -18,6 +13,6 @@
   }
  ],
  "status": "ok",
- "fetched_at": "2026-12-31T03:49:42+07:00",
+ "fetched_at": "2026-12-31T08:46:37+07:00",
  "method": "พาดหัวข่าว"
 }
